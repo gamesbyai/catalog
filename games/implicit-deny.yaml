@@ -1,0 +1,39 @@
+slug: implicit-deny
+title: Implicit Deny
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://implicit-deny.com/play
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-11-29
+creator:
+  name: Stephen Tennill
+  handle: stephen-tennill
+made:
+  models: []
+  tools:
+    - cursor
+  aiShare: most
+  source: "Creator's submission (issue #353)"
+  evidence: creator
+  notes: Built with Cursor; AI wrote most of the code, and I directed the design,
+    gameplay and balance.
+tech:
+  multiplayer: single
+genres:
+  - strategy
+media:
+  cover: games/implicit-deny/cover
+  screenshots:
+    - games/implicit-deny/shot-1
+    - games/implicit-deny/shot-2
+dates:
+  added: 2026-11-29
+  updated: 2026-11-29
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#353"
