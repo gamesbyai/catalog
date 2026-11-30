@@ -1,0 +1,44 @@
+slug: mykrillion-practice-dive
+title: MyKrillion Practice Dive
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://mykrillion.com/krillion-practice
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-11-30
+creator:
+  name: MyKrillion
+  handle: mykrillion
+made:
+  models: []
+  tools:
+    - codex
+  aiShare: some
+  source: "Creator's submission (issue #358)"
+  evidence: creator
+  notes: Codex helped develop and test the browser practice mode. It uses
+    MyKrillion’s own question bank. Players type an answer to each of seven
+    timed prompts, get an example answer afterwards, and can replay for a new
+    set.
+tech:
+  multiplayer: single
+genres:
+  - puzzle
+media:
+  cover: games/mykrillion-practice-dive/cover
+  screenshots:
+    - games/mykrillion-practice-dive/shot-1
+    - games/mykrillion-practice-dive/shot-2
+dates:
+  added: 2026-11-30
+  updated: 2026-11-30
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#358"
+  uploads:
+    ref: 495d4d89038c41a3
+    count: 1
