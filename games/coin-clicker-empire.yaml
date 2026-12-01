@@ -1,0 +1,40 @@
+slug: coin-clicker-empire
+title: Coin Clicker Empire
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://www.gamepix.com/play/coin-clicker-empire
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-01
+creator:
+  name: NexoArcade
+  handle: nexoarcade
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #375)"
+  evidence: creator
+  notes: Tap the coin, buy earners, grow your empire! Built AI-assisted in HTML5.
+    I designed the game, tested it and refined the gameplay by hand.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - simulation
+  - casual
+media:
+  cover: games/coin-clicker-empire/cover
+  screenshots:
+    - games/coin-clicker-empire/shot-1
+    - games/coin-clicker-empire/shot-2
+dates:
+  added: 2026-12-01
+  updated: 2026-12-01
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#375"
