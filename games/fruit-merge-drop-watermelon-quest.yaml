@@ -1,0 +1,40 @@
+slug: fruit-merge-drop-watermelon-quest
+title: "Fruit Merge Drop: Watermelon Quest"
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://www.y8.com/games/fruit_merge_drop_watermelon_quest
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-01
+creator:
+  name: NexoArcade
+  handle: nexoarcade
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #373)"
+  evidence: creator
+  notes: Drop fruits, merge pairs, grow the watermelon! Built AI-assisted in
+    HTML5. I designed the game, tested it and refined the gameplay by hand.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - puzzle
+  - casual
+media:
+  cover: games/fruit-merge-drop-watermelon-quest/cover
+  screenshots:
+    - games/fruit-merge-drop-watermelon-quest/shot-1
+    - games/fruit-merge-drop-watermelon-quest/shot-2
+dates:
+  added: 2026-12-01
+  updated: 2026-12-01
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#373"
