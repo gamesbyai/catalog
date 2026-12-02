@@ -1,0 +1,47 @@
+slug: stranger-s-phone
+title: Stranger's Phone
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://strangers-phone.vercel.app/?case=cold-feet-sampler&utm_source=gamesbyai&utm_campaign=beta
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-02
+creator:
+  name: Stranger's Phone
+  handle: stranger-s-phone
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: most
+  source: "Creator's submission (issue #396)"
+  evidence: creator
+  notes: "Made by a solo maker with a lot of AI help: the writing, the code and
+    the in-game screens are AI-assisted (Claude, including Claude Code); the
+    photographs are stock photos. Stranger's Phone is a fictional found-phone
+    mystery for phone and desktop browsers: a two-minute case, then five full
+    cases where you read the lock screen, work out the passcode, go through
+    messages, notes and photos, and choose the replies. Puzzle, mystery,
+    deduction, interactive fiction. Free while in beta."
+tech:
+  multiplayer: single
+genres:
+  - puzzle
+media:
+  cover: games/stranger-s-phone/cover
+  screenshots:
+    - games/stranger-s-phone/shot-1
+    - games/stranger-s-phone/shot-2
+dates:
+  added: 2026-12-02
+  updated: 2026-12-02
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#396"
+  uploads:
+    ref: 945b40521d510c7e
+    count: 3
