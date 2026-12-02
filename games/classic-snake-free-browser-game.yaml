@@ -1,0 +1,46 @@
+slug: classic-snake-free-browser-game
+title: Classic Snake – Free Browser Game
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://play-free-browser-games.blogspot.com/2026/11/play-snake-online-for-free.html
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-02
+creator:
+  name: Play Free Browser Games
+  handle: play-free-browser-games
+made:
+  models:
+    - gpt-6-1-sol
+  tools:
+    - chatgpt
+  aiShare: most
+  source: "Creator's submission (issue #394)"
+  evidence: creator
+  notes: ChatGPT assisted with developing the HTML5, CSS and JavaScript code,
+    including gameplay mechanics, scoring and responsive controls. I directed
+    the development, selected the design and published the game on Play Free
+    Browser Games. The game supports keyboard and touchscreen controls and is
+    completely free to play. The website is supported by advertising, so please
+    link directly to the original game page.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - arcade
+  - casual
+media:
+  cover: games/classic-snake-free-browser-game/cover
+  screenshots:
+    - games/classic-snake-free-browser-game/shot-1
+    - games/classic-snake-free-browser-game/shot-2
+dates:
+  added: 2026-12-02
+  updated: 2026-12-02
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#394"
