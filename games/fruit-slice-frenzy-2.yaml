@@ -1,0 +1,40 @@
+slug: fruit-slice-frenzy-2
+title: Fruit Slice Frenzy 2
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://www.gamepix.com/play/fruit-slice-frenzy-2
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-02
+creator:
+  name: NexoArcade
+  handle: nexoarcade
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #388)"
+  evidence: creator
+  notes: Slice fruit, dodge bombs, beat the clock! Built AI-assisted in HTML5. I
+    designed the game, tested it and refined the gameplay by hand.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - action
+  - arcade
+media:
+  cover: games/fruit-slice-frenzy-2/cover
+  screenshots:
+    - games/fruit-slice-frenzy-2/shot-1
+    - games/fruit-slice-frenzy-2/shot-2
+dates:
+  added: 2026-12-02
+  updated: 2026-12-02
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#388"
