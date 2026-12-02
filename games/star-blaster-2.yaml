@@ -1,0 +1,40 @@
+slug: star-blaster-2
+title: Star Blaster 2
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://www.gamepix.com/play/star-blaster-2
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-02
+creator:
+  name: NexoArcade
+  handle: nexoarcade
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #390)"
+  evidence: creator
+  notes: Blast alien waves, grab power-ups, beat the boss! Built AI-assisted in
+    HTML5. I designed the game, tested it and refined the gameplay by hand.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - shooter
+  - arcade
+media:
+  cover: games/star-blaster-2/cover
+  screenshots:
+    - games/star-blaster-2/shot-1
+    - games/star-blaster-2/shot-2
+dates:
+  added: 2026-12-02
+  updated: 2026-12-02
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#390"
