@@ -1,0 +1,46 @@
+slug: clay-track-clash
+title: Clay Track Clash
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://fecklesspleb.itch.io/clay-track-clash
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-02
+creator:
+  name: fecklesspleb
+  handle: fecklesspleb
+  links:
+    - https://fecklesspleb.itch.io
+made:
+  models: []
+  tools: []
+  aiShare: all
+  source: "Creator's submission (issue #403)"
+  evidence: creator
+  notes: "Built by AI coding agents working from a written brief. Gameplay code
+    and text were AI-assisted. The graphics are drawn at runtime by the game's
+    code (procedural, no image model). Sound is recorded CC0 audio by human
+    authors. A public devlog covers the slick-track mechanic:
+    https://fecklesspleb.itch.io/clay-track-clash/devlog/1825560/clay-track-cla\
+    sh-making-a-clay-oval-slick-off-as-the-race-goes-on"
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - arcade
+  - racing
+media:
+  cover: games/clay-track-clash/cover
+  screenshots:
+    - games/clay-track-clash/shot-1
+    - games/clay-track-clash/shot-2
+dates:
+  added: 2026-12-02
+  updated: 2026-12-02
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#403"
