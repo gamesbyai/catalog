@@ -1,0 +1,45 @@
+slug: onehop-ai-studio
+title: OneHop AI Studio
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://onehop.ai/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-02
+creator:
+  name: OneHop
+  handle: onehop
+made:
+  models: []
+  tools:
+    - claude-code
+    - cursor
+  aiShare: most
+  source: "Creator's submission (issue #400)"
+  evidence: creator
+  notes: OneHop brings 30+ frontier AI video and image models together in one web
+    studio and OpenAI-compatible API — Wan 3.0, Seedance 2.5, Kling 4.0, MAGI-2,
+    MiniMax H3, Nano Banana 4K & GPT Image 2.6, plus leading chat LLMs on one
+    pay-as-you-go balance.
+tech:
+  multiplayer: single
+genres:
+  - simulation
+media:
+  cover: games/onehop-ai-studio/cover
+  screenshots:
+    - games/onehop-ai-studio/shot-1
+    - games/onehop-ai-studio/shot-2
+dates:
+  added: 2026-12-02
+  updated: 2026-12-02
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#400"
+  uploads:
+    ref: 11e80097074c4986
+    count: 1
