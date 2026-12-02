@@ -1,0 +1,50 @@
+slug: one-day-little-viking
+title: One Day, Little Viking!
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://slew.games/one-day-little-viking
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-02
+creator:
+  name: Sejin
+  handle: leosejin
+  links:
+    - https://leosejin.itch.io
+made:
+  models: []
+  tools:
+    - antigravity
+  aiShare: all
+  source: "Creator's submission (issue #392)"
+  evidence: creator
+  notes: One Day, Little Viking! was built with Google Antigravity. The code,
+    pixel art, sound and text were all generated with AI; I directed the design,
+    tested each build and published it on slew.games, a site that turns memes
+    into original browser games. It is a fan game of the One Day, Little Viking
+    meme and uses no original audio or art from it.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - action
+  - arcade
+  - rhythm
+media:
+  cover: games/one-day-little-viking/cover
+  screenshots:
+    - games/one-day-little-viking/shot-1
+    - games/one-day-little-viking/shot-2
+dates:
+  added: 2026-12-02
+  updated: 2026-12-02
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#392"
+  uploads:
+    ref: d9e6aca357498207
+    count: 3
