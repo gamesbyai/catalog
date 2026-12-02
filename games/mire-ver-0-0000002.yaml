@@ -1,0 +1,53 @@
+slug: mire-ver-0-0000002
+title: MIRE Ver.0.0000002
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://pirowo.itch.io/mire
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-02
+creator:
+  name: PIROWO
+  handle: pirowo1
+  x: PIROWO1
+made:
+  models:
+    - gpt-6-astra
+  tools:
+    - chatgpt
+  aiShare: all
+  source: "Creator's submission (issue #398)"
+  evidence: creator
+  notes: MIRE is a found-footage horror game built through collaboration between a
+    human game designer and ChatGPT over 200+ iterations. The human directed the
+    game design, atmosphere, mechanics and playtesting, while AI implemented the
+    code. The entire world, including terrain, vegetation, creatures, weather
+    and spatial audio, is procedurally generated using raw WebGPU, WGSL and Web
+    Audio API. No external game engines, 3D assets, photographic textures,
+    AI-generated images or recorded audio. Everything fits into a single HTML
+    file under 1 MB.
+tech:
+  engine: webgpu
+  multiplayer: single
+genres:
+  - adventure
+  - horror
+  - survival
+media:
+  cover: games/mire-ver-0-0000002/cover
+  screenshots:
+    - games/mire-ver-0-0000002/shot-1
+    - games/mire-ver-0-0000002/shot-2
+dates:
+  added: 2026-12-02
+  updated: 2026-12-02
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#398"
+  uploads:
+    ref: 03aae8dd686cba21
+    count: 3
