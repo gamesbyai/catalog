@@ -1,0 +1,45 @@
+slug: checkpoint-speedway
+title: Checkpoint Speedway
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://fecklesspleb.itch.io/checkpoint-speedway
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-02
+creator:
+  name: fecklesspleb
+  handle: fecklesspleb
+  links:
+    - https://fecklesspleb.itch.io
+made:
+  models: []
+  tools: []
+  aiShare: all
+  source: "Creator's submission (issue #402)"
+  evidence: creator
+  notes: "Built by AI agents working from a written brief. The art is drawn by the
+    game's code (no image models) and the audio is third-party CC0. A public
+    devlog covers the gear-shift and billboard-text bugs:
+    https://fecklesspleb.itch.io/checkpoint-speedway/devlog/1825553/checkpoint-\
+    speedway-a-vanished-gear-shift-and-text-that-would-not-stay-on-the-sign"
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - arcade
+  - racing
+media:
+  cover: games/checkpoint-speedway/cover
+  screenshots:
+    - games/checkpoint-speedway/shot-1
+    - games/checkpoint-speedway/shot-2
+dates:
+  added: 2026-12-02
+  updated: 2026-12-02
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#402"
