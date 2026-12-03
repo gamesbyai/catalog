@@ -1,0 +1,56 @@
+slug: orbita-io
+title: ORBITA.io
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://playgama.com/it/gioco/iyvc5len4ficqm?from=playgama-ai
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-03
+creator:
+  name: jordan
+  handle: jordan
+made:
+  models:
+    - claude-opus-5-5
+  tools:
+    - claude-code
+  aiShare: most
+  source: "Creator's submission (issue #419)"
+  evidence: creator
+  notes: >-
+    I wrote part of the game code, then I described to Claude Code the main
+    update(dt) loop as the sole heart of the game, with entity lists (moons,
+    cores, power-ups, particles) and decoupled rendering, and from there he
+    partially generated the structure.
+
+
+    The manual work. The part I adjusted by hand was the jumps, that is, the
+    difficulty curve and the "feel": the values ​​for gravity, orbit radius,
+    magnetism, decay of moons above 500, bot skills, and slingshot recharge
+    times. I played, felt something wasn't right, and tweaked the numbers one by
+    one until the rhythm was just right.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - action
+  - casual
+  - io
+media:
+  cover: games/orbita-io/cover
+  screenshots:
+    - games/orbita-io/shot-1
+    - games/orbita-io/shot-2
+dates:
+  added: 2026-12-03
+  updated: 2026-12-03
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#419"
+  uploads:
+    ref: a22ee9493416d36b
+    count: 1
