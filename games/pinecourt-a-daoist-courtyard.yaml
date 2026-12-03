@@ -1,0 +1,46 @@
+slug: pinecourt-a-daoist-courtyard
+title: "Pinecourt: A Daoist Courtyard"
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://visitpinecourt.com/?lang=en&desk=lots&start=relationship-hall-visit#room/lots
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-03
+creator:
+  name: VisitPinecourt
+  handle: pinecourt-studio
+  links:
+    - https://github.com/pinecourt-studio
+made:
+  models: []
+  tools:
+    - codex
+  aiShare: most
+  source: "Creator's submission (issue #415)"
+  evidence: creator
+  notes: "VisitPinecourt directed the scene and reviewed both languages. OpenAI
+    Codex helped implement the Three.js hall, bamboo draw and two editable
+    replies. Take an unsent message into Sanqing Hall, bow or offer incense,
+    then draw a lot back at the desk. Keep that lot: write a private note if
+    they asked for space, or draft a check-in for the agreed time. Free without
+    sign-in. Live clip:
+    https://visitpinecourt.com/art/guides/sanqing-relationship-lot-en.mp4"
+tech:
+  multiplayer: single
+genres:
+  - simulation
+media:
+  cover: games/pinecourt-a-daoist-courtyard/cover
+  screenshots:
+    - games/pinecourt-a-daoist-courtyard/shot-1
+    - games/pinecourt-a-daoist-courtyard/shot-2
+dates:
+  added: 2026-12-03
+  updated: 2026-12-03
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#415"
