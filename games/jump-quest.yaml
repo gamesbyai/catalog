@@ -1,0 +1,40 @@
+slug: jump-quest
+title: Jump Quest
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://www.gamepix.com/play/jump-quest
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-03
+creator:
+  name: NexoArcade
+  handle: nexoarcade
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #406)"
+  evidence: creator
+  notes: AI-assisted
+tech:
+  multiplayer: single
+genres:
+  - arcade
+media:
+  cover: games/jump-quest/cover
+  screenshots:
+    - games/jump-quest/shot-1
+    - games/jump-quest/shot-2
+dates:
+  added: 2026-12-03
+  updated: 2026-12-03
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#406"
+  uploads:
+    ref: 9732cb89279eb02e
+    count: 1
