@@ -1,0 +1,40 @@
+slug: arrow-grid-escape
+title: Arrow Grid Escape
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://www.gamepix.com/play/arrow-grid-escape
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-03
+creator:
+  name: NexoArcade
+  handle: nexoarcade
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #408)"
+  evidence: creator
+  notes: AI-assisted
+tech:
+  multiplayer: single
+genres:
+  - puzzle
+media:
+  cover: games/arrow-grid-escape/cover
+  screenshots:
+    - games/arrow-grid-escape/shot-1
+    - games/arrow-grid-escape/shot-2
+dates:
+  added: 2026-12-03
+  updated: 2026-12-03
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#408"
+  uploads:
+    ref: 47e849119fb03a93
+    count: 1
