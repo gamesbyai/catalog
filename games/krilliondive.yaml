@@ -1,0 +1,43 @@
+slug: krilliondive
+title: KrillionDive
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://krilliondive.org/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-03
+creator:
+  name: Young Yin
+  handle: young-yin
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #417)"
+  evidence: creator
+  notes: I designed the rare-answer trivia concept and topic packs, then used AI
+    tools for the code, graphics and text. This is an independent fan-built
+    site, not a fork of krillion.io and not affiliated with it.
+tech:
+  multiplayer: single
+genres:
+  - puzzle
+  - trivia
+media:
+  cover: games/krilliondive/cover
+  screenshots:
+    - games/krilliondive/shot-1
+    - games/krilliondive/shot-2
+dates:
+  added: 2026-12-03
+  updated: 2026-12-03
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#417"
+  uploads:
+    ref: 5b205dc101b6ee24
+    count: 2
