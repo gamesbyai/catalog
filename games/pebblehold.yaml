@@ -1,0 +1,41 @@
+slug: pebblehold
+title: Pebblehold
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://www.gamepix.com/play/pebblehold
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-03
+creator:
+  name: NexoArcade
+  handle: nexoarcade
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #410)"
+  evidence: creator
+  notes: AI-assisted
+tech:
+  multiplayer: single
+genres:
+  - strategy
+  - tower-defense
+media:
+  cover: games/pebblehold/cover
+  screenshots:
+    - games/pebblehold/shot-1
+    - games/pebblehold/shot-2
+dates:
+  added: 2026-12-03
+  updated: 2026-12-03
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#410"
+  uploads:
+    ref: 1196ffe240a645bf
+    count: 1
