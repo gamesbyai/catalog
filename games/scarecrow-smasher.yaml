@@ -1,0 +1,48 @@
+slug: scarecrow-smasher
+title: Scarecrow Smasher
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://antgames.ai/play/scarecrow-smasher/#play
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-04
+creator:
+  name: Ant Games
+  handle: antgames-ai
+  links:
+    - https://antgames-ai.itch.io
+made:
+  models:
+    - claude-opus-4-6
+  tools:
+    - claude-code
+  aiShare: most
+  source: "Creator's submission (issue #429)"
+  evidence: creator
+  notes: "Built with Claude Code using Three.js and WebGL2. We tuned a sub-stepped
+    3D iron flail physics rig, hitstop, momentum chains, and escalating
+    scarecrow arena waves for crisp tactile combat right in the browser. Free to
+    play with no pay to win and no sign-up required. Official guide:
+    https://antgames.ai/guide/scarecrow-smasher/"
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - action
+  - arcade
+  - fighting
+media:
+  cover: games/scarecrow-smasher/cover
+  screenshots:
+    - games/scarecrow-smasher/shot-1
+    - games/scarecrow-smasher/shot-2
+dates:
+  added: 2026-12-04
+  updated: 2026-12-04
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#429"
