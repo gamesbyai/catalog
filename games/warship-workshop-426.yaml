@@ -1,0 +1,49 @@
+slug: warship-workshop-426
+title: Warship Workshop
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://antgames.ai/play/warship-workshop/#play
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-04
+creator:
+  name: Ant Games
+  handle: antgames-ai
+  links:
+    - https://antgames-ai.itch.io
+made:
+  models:
+    - claude-opus-4-6
+  tools:
+    - claude-code
+  aiShare: most
+  source: "Creator's submission (issue #426)"
+  evidence: creator
+  notes: "Built with Claude Code using Three.js and WebGL2. We iterated on a
+    modular 3D starship editor (289 parts across 30 hulls), balanced
+    reactor/shield/turret physics, and built an asynchronous 1,000-rank online
+    ladder auto-battler. Free to play in the browser with no pay to win and no
+    sign-up required. Official guide:
+    https://antgames.ai/guide/warship-workshop/"
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - action
+  - simulation
+  - strategy
+media:
+  cover: games/warship-workshop/cover
+  screenshots:
+    - games/warship-workshop/shot-1
+    - games/warship-workshop/shot-2
+dates:
+  added: 2026-12-04
+  updated: 2026-12-04
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#426"
