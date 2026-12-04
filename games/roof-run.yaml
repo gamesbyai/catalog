@@ -1,0 +1,46 @@
+slug: roof-run
+title: ROOF RUN
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://ironrailgames.itch.io/roof-run
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-04
+creator:
+  name: Ironrail Games
+  handle: ironrailgames
+  links:
+    - https://ironrailgames.itch.io
+made:
+  models: []
+  tools: []
+  aiShare: all
+  source: "Creator's submission (issue #436)"
+  evidence: creator
+  notes: "Code and canvas art were written with AI assistance. A large language
+    model (text and code), directed and tested by me, wrote essentially all of
+    the code. No image-generation or audio-generation models were used: all
+    visuals are drawn on an HTML5 canvas in code and all sound is synthesised at
+    runtime with the Web Audio API. The only third-party item is the Oswald font
+    under the SIL OFL."
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - action
+  - arcade
+media:
+  cover: games/roof-run/cover
+  screenshots:
+    - games/roof-run/shot-1
+    - games/roof-run/shot-2
+dates:
+  added: 2026-12-04
+  updated: 2026-12-04
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#436"
