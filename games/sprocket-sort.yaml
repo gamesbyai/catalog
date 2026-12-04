@@ -1,0 +1,44 @@
+slug: sprocket-sort
+title: Sprocket Sort
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://www.gamepix.com/play/sprocket-sort
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-04
+creator:
+  name: NexoArcade
+  handle: mujahid12
+  links:
+    - https://mujahid12.itch.io
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #421)"
+  evidence: creator
+  notes: AI-assisted
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - arcade
+  - puzzle
+media:
+  cover: games/sprocket-sort/cover
+  screenshots:
+    - games/sprocket-sort/shot-1
+    - games/sprocket-sort/shot-2
+dates:
+  added: 2026-12-04
+  updated: 2026-12-04
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#421"
+  uploads:
+    ref: 4fc21340625cc725
+    count: 1
