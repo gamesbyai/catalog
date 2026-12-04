@@ -1,0 +1,50 @@
+slug: star-against-the-dark
+title: Star Against the Dark
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://antgames.ai/play/star-against-the-dark/#play
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-04
+creator:
+  name: Ant Games
+  handle: antgames-ai
+  links:
+    - https://antgames-ai.itch.io
+made:
+  models:
+    - claude-opus-4-6
+  tools:
+    - claude-code
+  aiShare: most
+  source: "Creator's submission (issue #432)"
+  evidence: creator
+  notes: "Built with Claude Code on a custom raw WebGL2 HDR engine (not Three.js).
+    We developed orbital bullet-heaven movement around a dying star, dense alien
+    swarm instancing, weapon synergy builds, and cosmic boss fights. Free to
+    play in the browser with no pay to win and no sign-up required, and also
+    live on Google Play:
+    https://play.google.com/store/apps/details?id=ai.antgames.staragainstthedar\
+    k"
+tech:
+  engine: webgl
+  multiplayer: single
+genres:
+  - action
+  - shooter
+  - roguelike
+media:
+  cover: games/star-against-the-dark/cover
+  screenshots:
+    - games/star-against-the-dark/shot-1
+    - games/star-against-the-dark/shot-2
+dates:
+  added: 2026-12-04
+  updated: 2026-12-04
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#432"
