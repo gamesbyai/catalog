@@ -1,0 +1,49 @@
+slug: bridge-stress-test
+title: Bridge Stress Test
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://antgames.ai/play/bridge-stress-test/#play
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-04
+creator:
+  name: Ant Games
+  handle: antgames-ai
+  links:
+    - https://antgames-ai.itch.io
+made:
+  models:
+    - claude-opus-4-6
+  tools:
+    - claude-code
+  aiShare: most
+  source: "Creator's submission (issue #427)"
+  evidence: creator
+  notes: "Built with Claude Code using Three.js and WebGL2. We engineered a 3D
+    railway truss and cable stress solver, crafted 60 levels across 5 rail
+    lines, and added a daily engineering puzzle, free-build sandbox mode, and
+    built-in level editor. Free to play in the browser with no pay to win and no
+    sign-up required. Official guide:
+    https://antgames.ai/guide/bridge-stress-test/"
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - simulation
+  - puzzle
+  - sandbox
+media:
+  cover: games/bridge-stress-test/cover
+  screenshots:
+    - games/bridge-stress-test/shot-1
+    - games/bridge-stress-test/shot-2
+dates:
+  added: 2026-12-04
+  updated: 2026-12-04
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#427"
