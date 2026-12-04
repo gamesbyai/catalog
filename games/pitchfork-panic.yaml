@@ -1,0 +1,46 @@
+slug: pitchfork-panic
+title: Pitchfork Panic
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://playgama.ai/play/n44qogyq6oyqas
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-04
+creator:
+  name: fecklesspleb
+  handle: fecklesspleb
+  links:
+    - https://fecklesspleb.itch.io
+made:
+  models: []
+  tools: []
+  aiShare: all
+  source: "Creator's submission (issue #438)"
+  evidence: creator
+  notes: "Built by AI agents (tool: Grok Bot). Code, graphics and text were made
+    by AI. The art is drawn by the game's code, not an image model. Audio is
+    third-party CC0."
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - action
+  - arcade
+media:
+  cover: games/pitchfork-panic/cover
+  screenshots:
+    - games/pitchfork-panic/shot-1
+    - games/pitchfork-panic/shot-2
+dates:
+  added: 2026-12-04
+  updated: 2026-12-04
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#438"
+  uploads:
+    ref: d3fd923ccd28ba57
+    count: 2
