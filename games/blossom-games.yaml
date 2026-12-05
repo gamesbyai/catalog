@@ -1,0 +1,45 @@
+slug: blossom-games
+title: blossom games
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://blossomgamez.com/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-05
+creator:
+  name: Naveed
+  handle: naveed
+made:
+  models: []
+  tools:
+    - cursor
+  aiShare: most
+  source: "Creator's submission (issue #440)"
+  evidence: creator
+  notes: Built with Cursor, an AI coding editor. I described the game — a free
+    daily word puzzle in seven letters around a centre letter, every word must
+    include it — and Cursor wrote the code. I tested it, fixed the layout and
+    tuned the rules by hand.
+tech:
+  multiplayer: single
+genres:
+  - puzzle
+  - casual
+media:
+  cover: games/blossom-games/cover
+  screenshots:
+    - games/blossom-games/shot-1
+    - games/blossom-games/shot-2
+dates:
+  added: 2026-12-05
+  updated: 2026-12-05
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#440"
+  uploads:
+    ref: 375fe1560d8b65e8
+    count: 1
