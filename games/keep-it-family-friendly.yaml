@@ -1,0 +1,47 @@
+slug: keep-it-family-friendly
+title: Keep It Family-Friendly!
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://slew.games/nick-eh-30-gta-6
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-06
+creator:
+  name: Sejin
+  handle: leosejin
+  links:
+    - https://leosejin.itch.io
+made:
+  models: []
+  tools:
+    - antigravity
+  aiShare: most
+  source: "Creator's submission (issue #450)"
+  evidence: creator
+  notes: "Made by Slew with Google Antigravity: the code, pixel art, sound and
+    text were generated with AI and then play-tested and tuned by hand. It is
+    one of Slew's meme games, each built around a meme people are sharing."
+tech:
+  multiplayer: single
+genres:
+  - action
+  - shooter
+  - arcade
+media:
+  cover: games/keep-it-family-friendly/cover
+  screenshots:
+    - games/keep-it-family-friendly/shot-1
+    - games/keep-it-family-friendly/shot-2
+dates:
+  added: 2026-12-06
+  updated: 2026-12-06
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#450"
+  uploads:
+    ref: fab015740fb87b60
+    count: 3
