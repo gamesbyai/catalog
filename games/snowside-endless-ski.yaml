@@ -1,0 +1,44 @@
+slug: snowside-endless-ski
+title: Snowside Endless Ski
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://snowsidehotels.com/game/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-06
+creator:
+  name: Snowside Hotels
+  handle: snowside-hotels
+made:
+  models: []
+  tools: []
+  aiShare: all
+  source: "Creator's submission (issue #455)"
+  evidence: creator
+  notes: "Built with an AI coding assistant (tool unknown) on the Phaser engine.
+    One-tap endless downhill ski game: tap, click or Space to jump, hold to
+    float longer. No ads, no in-app purchases."
+tech:
+  engine: phaser
+  multiplayer: single
+genres:
+  - arcade
+  - casual
+media:
+  cover: games/snowside-endless-ski/cover
+  screenshots:
+    - games/snowside-endless-ski/shot-1
+    - games/snowside-endless-ski/shot-2
+dates:
+  added: 2026-12-06
+  updated: 2026-12-06
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#455"
+  uploads:
+    ref: d04af461ffd052d0
+    count: 3
