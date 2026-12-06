@@ -1,0 +1,43 @@
+slug: deck-dash
+title: Deck Dash
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://bigcruiseliners.com/game/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-06
+creator:
+  name: Big Cruise Liners
+  handle: big-cruise-liners
+made:
+  models: []
+  tools: []
+  aiShare: all
+  source: "Creator's submission (issue #457)"
+  evidence: creator
+  notes: "Built with Claude (AI) on the Phaser engine. A one-tap cruise ship
+    runner: tap, click or Space to jump."
+tech:
+  engine: phaser
+  multiplayer: single
+genres:
+  - arcade
+  - casual
+media:
+  cover: games/deck-dash/cover
+  screenshots:
+    - games/deck-dash/shot-1
+    - games/deck-dash/shot-2
+dates:
+  added: 2026-12-06
+  updated: 2026-12-06
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#457"
+  uploads:
+    ref: 7b9971d956f5cde0
+    count: 3
