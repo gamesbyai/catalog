@@ -1,0 +1,53 @@
+slug: tiny-city-works
+title: Tiny City Works
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://is.gd/tinycityworks
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-06
+creator:
+  name: Jaaairo
+  handle: theone-jaaairo
+  youtube: "@theone_jaaairo"
+made:
+  models: []
+  tools: []
+  aiShare: all
+  source: "Creator's submission (issue #448)"
+  evidence: creator
+  notes: >-
+    This game was made for the Games for Change game jam. Google's Playground
+    isn't available in my country but they accepted my submission to enter the
+    competition and granted me access.
+
+
+    I adapted the traditional game dev approach dividing the production into
+    specific areas: Art Direction, Game Design, UX/UI, Game Feel and QA. This
+    way I used ChatGPT to help me write better prompts, going back and forth on
+    the iteration. The whole development process took four days working on my
+    spare time. No external asset was used, the game was created entirely on
+    Playground.
+tech:
+  multiplayer: single
+genres:
+  - puzzle
+  - casual
+media:
+  cover: games/tiny-city-works/cover
+  screenshots:
+    - games/tiny-city-works/shot-1
+    - games/tiny-city-works/shot-2
+dates:
+  added: 2026-12-06
+  updated: 2026-12-06
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#448"
+  uploads:
+    ref: 646f252e3b0e412a
+    count: 3
