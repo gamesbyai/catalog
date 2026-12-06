@@ -1,0 +1,51 @@
+slug: macaly-dance-off
+title: Macaly Dance-Off
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://dance.macaly.games/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-06
+creator:
+  name: Tomas Rychlik
+  handle: rychlis
+  x: rychlis
+made:
+  models:
+    - claude-opus-5-5
+  tools:
+    - claude-code
+  aiShare: most
+  source: "Creator's submission (issue #459)"
+  evidence: creator
+  notes: "I built Macaly Dance-Off with Claude Code connected to Macaly through
+    the Macaly MCP, mostly on Claude Opus 5.5. I described what I wanted: live
+    rooms, ghost players from real replays, D/F/J/K lanes, Easy and Hard modes.
+    The AI wrote nearly all of the code, and I made a few small changes in the
+    Macaly agent. The live rooms and the leaderboard run on Convex. My job was
+    mostly playing it, spotting what felt off and asking for fixes."
+tech:
+  engine: react
+  multiplayer: online
+genres:
+  - arcade
+  - casual
+  - rhythm
+media:
+  cover: games/macaly-dance-off/cover
+  screenshots:
+    - games/macaly-dance-off/shot-1
+    - games/macaly-dance-off/shot-2
+dates:
+  added: 2026-12-06
+  updated: 2026-12-06
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#459"
+  uploads:
+    ref: d04794768f7763fc
+    count: 3
