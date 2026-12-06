@@ -1,0 +1,42 @@
+slug: aimon-battle-tower
+title: "AIMON: Battle Tower"
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://aimon.gg/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-06
+creator:
+  name: Jay
+  handle: jay
+made:
+  models: []
+  tools:
+    - claude-code
+    - codex
+  aiShare: most
+  source: "Creator's submission (issue #446)"
+  evidence: creator
+  notes: I designed the monsters, moves and Tower rules and tested them in battle.
+    Claude Code and Codex helped implement the game, and I used AI-assisted
+    artwork. MonTube recreates each run from its seed, team and the player’s
+    choices.
+tech:
+  multiplayer: single
+genres:
+  - strategy
+media:
+  cover: games/aimon-battle-tower/cover
+  screenshots:
+    - games/aimon-battle-tower/shot-1
+    - games/aimon-battle-tower/shot-2
+dates:
+  added: 2026-12-06
+  updated: 2026-12-06
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#446"
