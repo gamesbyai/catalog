@@ -1,0 +1,42 @@
+slug: first-english-words
+title: First English Words
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://hangmangameonline.com/first-english-words.html
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-07
+creator:
+  name: Yogev
+  handle: yogev
+made:
+  models: []
+  tools:
+    - chatgpt
+  aiShare: most
+  source: "Creator's submission (issue #463)"
+  evidence: creator
+  notes: I wanted beginners to be able to guess a word even when they only know
+    its first letter. I designed the 20-round activity around a picture clue and
+    a few letters to tap, with no audio required. I used ChatGPT to implement
+    the browser game and refined the layout and the version teachers can embed.
+tech:
+  multiplayer: single
+genres:
+  - educational
+  - word
+media:
+  cover: games/first-english-words/cover
+  screenshots:
+    - games/first-english-words/shot-1
+    - games/first-english-words/shot-2
+dates:
+  added: 2026-12-07
+  updated: 2026-12-07
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#463"
