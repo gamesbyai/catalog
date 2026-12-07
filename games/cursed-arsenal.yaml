@@ -1,0 +1,53 @@
+slug: cursed-arsenal
+title: CURSED ARSENAL
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://goodjunghee.itch.io/cursed-arsenal
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-07
+creator:
+  name: Workuniverse
+  handle: goodjunghee
+  links:
+    - https://goodjunghee.itch.io
+made:
+  models: []
+  tools:
+    - claude-code
+    - codex
+  aiShare: most
+  source: "Creator's submission (issue #465)"
+  evidence: creator
+  notes: Solo developer. Claude Code wrote the combat loop, save system, card and
+    evolution logic and ran balance passes. Codex wrote the build and data
+    conversion tooling. Higgsfield and GPT Image made the original art, which I
+    scaled down to the pixel grid and cleaned by hand. PixelLab made and refined
+    the monster, terrain and effect sprites and animation frames. Kling made the
+    intro film, programs written with Claude synthesized the music and SFX, and
+    ElevenLabs voices the trailer. Design, balance, the 40 chapter layouts, QA
+    and store setup were mine.
+tech:
+  engine: godot
+  multiplayer: single
+genres:
+  - action
+  - roguelike
+media:
+  cover: games/cursed-arsenal/cover
+  screenshots:
+    - games/cursed-arsenal/shot-1
+    - games/cursed-arsenal/shot-2
+dates:
+  added: 2026-12-07
+  updated: 2026-12-07
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#465"
+  uploads:
+    ref: 9088ba4622bafd29
+    count: 3
