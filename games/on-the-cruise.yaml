@@ -1,0 +1,41 @@
+slug: on-the-cruise
+title: On The Cruise
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://playertwo.plus/game/cruise
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-08
+creator:
+  name: Dude Games
+  handle: dude-games
+made:
+  models: []
+  tools: []
+  aiShare: all
+  source: "Creator's submission (issue #474)"
+  evidence: creator
+  notes: "Graphics and code were both built with AI. Written in three.js. A
+    roguelite naval adventure: sail the Brightwater, sink raiders and raise your
+    bounty. Free to play."
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - action
+  - adventure
+media:
+  cover: games/on-the-cruise/cover
+  screenshots:
+    - games/on-the-cruise/shot-1
+    - games/on-the-cruise/shot-2
+dates:
+  added: 2026-12-08
+  updated: 2026-12-08
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#474"
