@@ -1,0 +1,41 @@
+slug: foot-it
+title: Foot It
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://playertwo.plus/game/foot-it
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-08
+creator:
+  name: Dude Games
+  handle: dude-games
+made:
+  models: []
+  tools: []
+  aiShare: all
+  source: "Creator's submission (issue #472)"
+  evidence: creator
+  notes: Graphics and code were both built with AI. Written in three.js. Arcade
+    3v3 street football with big heads, skill moves and bicycle-kick Netbusters,
+    with friends. Free to play.
+tech:
+  engine: threejs
+  multiplayer: online
+genres:
+  - arcade
+  - casual
+media:
+  cover: games/foot-it/cover
+  screenshots:
+    - games/foot-it/shot-1
+    - games/foot-it/shot-2
+dates:
+  added: 2026-12-08
+  updated: 2026-12-08
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#472"
