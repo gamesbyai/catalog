@@ -1,0 +1,41 @@
+slug: hoop-it
+title: Hoop It
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://playertwo.plus/game/hoop-it
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-08
+creator:
+  name: Dude Games
+  handle: dude-games
+made:
+  models: []
+  tools: []
+  aiShare: all
+  source: "Creator's submission (issue #471)"
+  evidence: creator
+  notes: Graphics and code were both built with AI. Written in three.js. Arcade
+    streetball with big heads and bigger dunks, played with friends online or on
+    one couch. Free to play.
+tech:
+  engine: threejs
+  multiplayer: online
+genres:
+  - arcade
+  - casual
+media:
+  cover: games/hoop-it/cover
+  screenshots:
+    - games/hoop-it/shot-1
+    - games/hoop-it/shot-2
+dates:
+  added: 2026-12-08
+  updated: 2026-12-08
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#471"
