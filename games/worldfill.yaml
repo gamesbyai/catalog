@@ -1,0 +1,47 @@
+slug: worldfill
+title: Worldfill
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://www.jang.work/games/worldfill
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-08
+creator:
+  name: Jang Trinh
+  handle: jang-trinh
+made:
+  models: []
+  tools:
+    - antigravity
+  aiShare: all
+  source: "Creator's submission (issue #467)"
+  evidence: creator
+  notes: Worldfill is a free brain-training puzzle game that plays in the browser,
+    with no sign-in and no ads. Explore and shape eight living 3D miniature
+    worlds with spatial combos, four seasons, dynamic lighting, and a calm focus
+    timer. Almost all of the code was written with Google Antigravity.
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - simulation
+  - puzzle
+  - casual
+media:
+  cover: games/worldfill/cover
+  screenshots:
+    - games/worldfill/shot-1
+    - games/worldfill/shot-2
+dates:
+  added: 2026-12-08
+  updated: 2026-12-08
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#467"
+  uploads:
+    ref: b4cb07175251a872
+    count: 1
