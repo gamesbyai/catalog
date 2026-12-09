@@ -1,0 +1,45 @@
+slug: wrecktangle
+title: Wrecktangle
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://playertwo.plus/game/wrecktangle
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-09
+creator:
+  name: Dude Games
+  handle: thedudee
+  x: TheDudee
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: most
+  source: "Creator's submission (issue #487)"
+  evidence: creator
+  notes: Built with three.js and Claude Code; 3D models made with Tripo and Meshy.
+    Published on PlayerTwo by Dude Games.
+tech:
+  engine: threejs
+  multiplayer: online
+genres:
+  - arcade
+  - racing
+media:
+  cover: games/wrecktangle/cover
+  screenshots:
+    - games/wrecktangle/shot-1
+    - games/wrecktangle/shot-2
+dates:
+  added: 2026-12-09
+  updated: 2026-12-09
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#487"
+  uploads:
+    ref: 1fe2d330cfbb25b4
+    count: 3
