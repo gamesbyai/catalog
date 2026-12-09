@@ -1,0 +1,45 @@
+slug: special-strike-js
+title: Special Strike JS
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://html5.g55.co/special-strike-js/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-09
+creator:
+  name: G55.CO
+  handle: g55-co
+made:
+  models: []
+  tools:
+    - codex
+    - chatgpt
+  aiShare: some
+  source: "Creator's submission (issue #489)"
+  evidence: creator
+  notes: G55.CO directed the 4v4 mode, map rotation and playtesting. ChatGPT and
+    OpenAI Codex assisted with JavaScript, Three.js map work and tests. This
+    three-minute solo FPS has seven bots and ten rotating maps, with keyboard
+    and mouse or landscape touch controls. It contains simulated combat and
+    blood effects. Please embed only the official URL and preserve fullscreen,
+    pointer lock and the three optional More Games links.
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - shooter
+media:
+  cover: games/special-strike-js/cover
+  screenshots:
+    - games/special-strike-js/shot-1
+    - games/special-strike-js/shot-2
+dates:
+  added: 2026-12-09
+  updated: 2026-12-09
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#489"
