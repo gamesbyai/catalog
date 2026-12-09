@@ -1,0 +1,45 @@
+slug: after-hours
+title: AFTER HOURS
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://playertwo.plus/game/after-hours
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-09
+creator:
+  name: Dude Games
+  handle: thedudee
+  x: TheDudee
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: most
+  source: "Creator's submission (issue #485)"
+  evidence: creator
+  notes: Built with three.js and Claude Code; 3D models made with Tripo and Meshy.
+    Published on PlayerTwo by Dude Games.
+tech:
+  engine: threejs
+  multiplayer: online
+genres:
+  - arcade
+  - racing
+media:
+  cover: games/after-hours/cover
+  screenshots:
+    - games/after-hours/shot-1
+    - games/after-hours/shot-2
+dates:
+  added: 2026-12-09
+  updated: 2026-12-09
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#485"
+  uploads:
+    ref: c8d893fbd1bdd1ac
+    count: 3
