@@ -1,0 +1,48 @@
+slug: pet-the-cat-by-cat-sudoku
+title: Pet the Cat Online by Cat Sudoku
+tagline: Pet, brush and feed a purring cat in your browser.
+description: >-
+  Open a quiet cat room and stroke Mochi with a mouse or fingertip to hear him
+  purr. Brush his fur or offer him a fish. Play for a short break, or follow
+  the optional Cat Sudoku puzzles to adopt 14 more cats that come to the
+  room. The game is free in desktop and mobile browsers, with no sign-up or
+  download.
+play:
+  url: https://catsudoku.org/pet-the-cat
+  embeddable: false
+  platforms: [browser, mobile]
+  controls:
+    - Stroke Mochi with a mouse or fingertip to hear him purr.
+    - Select the brush or fish button for another interaction.
+    - Use Tab and Enter to operate the on-screen controls with a keyboard.
+creator:
+  name: Henry Zhang
+  handle: hongcsd
+  links:
+    - https://github.com/hongcsd
+made:
+  models: []
+  providers: [openai]
+  tools: [codex]
+  aiShare: some
+  source: Public disclosure by the creator
+  evidence: creator
+  evidenceUrl: https://github.com/muyangfu/awesome-ai-web-games/issues/12
+  notes: >-
+    I directed the cat room and the optional Sudoku puzzles that let players
+    adopt more cats. Codex assisted JavaScript development and testing.
+    The cat portraits use ImageGen artwork based on original character
+    references. The browser runs the pet interactions and puzzles locally.
+tech:
+  multiplayer: single
+genres: [simulation, casual]
+tags: [cats, virtual-pet]
+media:
+  cover: games/pet-the-cat-by-cat-sudoku/cover
+dates:
+  released: '2026-12-06'
+  added: '2026-12-10'
+  updated: '2026-12-10'
+status: live
+provenance:
+  foundVia: pr
