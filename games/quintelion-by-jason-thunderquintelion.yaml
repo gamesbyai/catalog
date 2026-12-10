@@ -1,0 +1,46 @@
+slug: quintelion-by-jason-thunderquintelion
+title: Quintelion by jason.thunderQuintelion
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://jasonthunder.itch.io/quintelion
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-10
+creator:
+  name: jasonthunder
+  handle: jasonthunder
+made:
+  models:
+    - gpt-6-1-sol
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #492)"
+  evidence: creator
+  notes: I developed Quintelion over three months using ChatGPT for coding,
+    debugging, graphics and animations, and Suno AI for music (with commercial
+    rights). I personally designed the gameplay, maps, bosses, skills, equipment
+    systems and progression. Built with HTML, CSS and JavaScript, the game
+    evolved from a simple prototype into a fantasy action RPG through continuous
+    testing, refinement and player feedback.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - action
+  - adventure
+  - rpg
+media:
+  cover: games/quintelion-by-jason-thunderquintelion/cover
+  screenshots:
+    - games/quintelion-by-jason-thunderquintelion/shot-1
+    - games/quintelion-by-jason-thunderquintelion/shot-2
+dates:
+  added: 2026-12-10
+  updated: 2026-12-10
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#492"
