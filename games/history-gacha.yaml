@@ -1,0 +1,46 @@
+slug: history-gacha
+title: History Gacha
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://historygacha.com/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-11
+creator:
+  name: James
+  handle: james
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #494)"
+  evidence: creator
+  notes: History Gacha is a free browser-based historical character gacha and 3v3
+    strategy card game featuring 380,000+ real historical figures sourced from
+    Wikipedia and Wikidata, with zero in-app purchases and instant guest play.
+    We used AI coding assistants to scaffold the web frontend, card rendering,
+    and Wikidata ETL pipeline, then hand-tuned the 3v3 battle mechanics, rarity
+    tiers, era synergies, and mobile/desktop UI.
+tech:
+  multiplayer: single
+genres:
+  - strategy
+  - casual
+media:
+  cover: games/history-gacha/cover
+  screenshots:
+    - games/history-gacha/shot-1
+    - games/history-gacha/shot-2
+dates:
+  added: 2026-12-11
+  updated: 2026-12-11
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#494"
+  uploads:
+    ref: 8577b6ec7beb30e0
+    count: 2
