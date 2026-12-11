@@ -1,0 +1,51 @@
+slug: yohon-bound-souls
+title: "Yohon: Bound Souls"
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://ugiomin31-ops.itch.io/gangho-hero-mockup
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-11
+creator:
+  name: ugiomin31
+  handle: ugiomin31
+  x: ugiomin31
+made:
+  models:
+    - claude-opus-5-5
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #496)"
+  evidence: creator
+  notes: "Solo project. A coding agent running Claude wrote the code: no engine,
+    plain HTML5 canvas, and two WebSocket game servers (one is a standby copy).
+    I set the direction, play each build and review the results; about 1,280
+    automated tests have to pass before a build ships. Art is GPT Image. The
+    hard part was keeping 210 familiars in one style, so I regenerated them many
+    times. Sound effects and ambience are ElevenLabs, the music is CC0. Text and
+    translations (Korean, English, Japanese, Simplified Chinese) started as AI
+    drafts that I cut down a lot."
+tech:
+  engine: canvas
+  multiplayer: online
+genres:
+  - action
+  - rpg
+media:
+  cover: games/yohon-bound-souls/cover
+  screenshots:
+    - games/yohon-bound-souls/shot-1
+    - games/yohon-bound-souls/shot-2
+dates:
+  added: 2026-12-11
+  updated: 2026-12-11
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#496"
+  uploads:
+    ref: 0f7547bd0157029a
+    count: 3
