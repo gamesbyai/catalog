@@ -1,0 +1,44 @@
+slug: the-little-collector
+title: The Little Collector (集集王)
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://koi.vividcats.org/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-12
+creator:
+  name: Luna (vividcats.org)
+  handle: luna-vividcats-org
+made:
+  models: []
+  tools:
+    - muse-code
+  aiShare: some
+  source: "Creator's submission (issue #500)"
+  evidence: creator
+  notes: "A long-running cozy 3D browser game created and developed by Luna on her
+    own VPS: explore a lakeside town, fish, collect treasures, build a
+    collection house, and travel to sightseeing maps such as Jeju Island. Recent
+    content and fixes (new maps, performance work, English localization) were
+    done with the Muse AI assistant under Luna's direction and review. Playable
+    in English and Traditional Chinese via the in-game language switch."
+tech:
+  multiplayer: online
+genres:
+  - simulation
+  - casual
+media:
+  cover: games/the-little-collector/cover
+  screenshots:
+    - games/the-little-collector/shot-1
+    - games/the-little-collector/shot-2
+dates:
+  added: 2026-12-12
+  updated: 2026-12-12
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#500"
