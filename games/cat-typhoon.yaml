@@ -1,0 +1,45 @@
+slug: cat-typhoon
+title: Cat Typhoon
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://typhoon.vividcats.org/en/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-12
+creator:
+  name: Luna (vividcats.org)
+  handle: luna-vividcats-org
+made:
+  models: []
+  tools:
+    - muse-code
+  aiShare: most
+  source: "Creator's submission (issue #498)"
+  evidence: creator
+  notes: "Designed and directed by Luna, built with the Muse AI assistant: Luna
+    set the concept (a cat tornado absorbing a Taiwan night market), playtested
+    and tuned the feel, and Muse wrote most of the HTML/CSS/JavaScript game
+    code, the leaderboard/shop backend, and the English/Japanese translations
+    under her direction. Deployed on Luna's own VPS. Free to play, no download
+    or sign-up."
+tech:
+  multiplayer: single
+genres:
+  - arcade
+  - casual
+  - io
+media:
+  cover: games/cat-typhoon/cover
+  screenshots:
+    - games/cat-typhoon/shot-1
+    - games/cat-typhoon/shot-2
+dates:
+  added: 2026-12-12
+  updated: 2026-12-12
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#498"
