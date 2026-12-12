@@ -1,0 +1,41 @@
+slug: playroom
+title: Playroom
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://play.vividcats.org/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-12
+creator:
+  name: Luna (vividcats.org)
+  handle: luna-vividcats-org
+made:
+  models: []
+  tools:
+    - muse-code
+  aiShare: some
+  source: "Creator's submission (issue #502)"
+  evidence: creator
+  notes: "A bilingual browser mini-game platform by Luna: 64 free mini games, no
+    download and no sign-up. Built and maintained by Luna, with the Muse AI
+    assistant helping on some games and site features under her direction."
+tech:
+  multiplayer: single
+genres:
+  - arcade
+  - casual
+media:
+  cover: games/playroom/cover
+  screenshots:
+    - games/playroom/shot-1
+    - games/playroom/shot-2
+dates:
+  added: 2026-12-12
+  updated: 2026-12-12
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#502"
