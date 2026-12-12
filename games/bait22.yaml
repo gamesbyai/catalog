@@ -1,0 +1,46 @@
+slug: bait22
+title: Bait22
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://bait22.com/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-12
+creator:
+  name: Young Yin
+  handle: young-yin
+made:
+  models: []
+  tools: []
+  aiShare: some
+  source: "Creator's submission (issue #504)"
+  evidence: creator
+  notes: "Bait22 is a free instant-play HTML5 American football quarterback
+    browser game. AI was used to help build the code, graphics, and text. It is
+    an independent game, not affiliated with qbdimes.io or any football league.
+    Read the defense, pump fake Safety #22 (Q/E), and throw deep (A/W/D) for the
+    game-winning touchdown; includes Quick Drill, Practice mode against 8
+    defensive schemes and a shared Daily Challenge."
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - arcade
+media:
+  cover: games/bait22/cover
+  screenshots:
+    - games/bait22/shot-1
+    - games/bait22/shot-2
+dates:
+  added: 2026-12-12
+  updated: 2026-12-12
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#504"
+  uploads:
+    ref: a4a715ae14accf07
+    count: 1
