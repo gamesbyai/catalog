@@ -1,0 +1,45 @@
+slug: slideora-number-puzzle
+title: "Slideora: Number Puzzle"
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://www.gamepix.com/play/slideora-number-puzzle
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-13
+creator:
+  name: Kaifdev
+  handle: kaifdevs
+  links:
+    - https://kaifdevs.itch.io
+made:
+  models: []
+  tools:
+    - muse-code
+  aiShare: most
+  source: "Creator's submission (issue #506)"
+  evidence: creator
+  notes: "Slideora: Number Puzzle is a sliding number puzzle by Kaifdev with 90
+    levels from 3x3 to 7x7 boards, daily rewards, a leaderboard, and 7
+    mini-games. It was built with Muse (Meta AI assistant) helping write most of
+    the code; Kabeer directed the design and features and tested the game.
+    Native Android (Java) for the APK, HTML5/JavaScript for the web build."
+tech:
+  multiplayer: single
+genres:
+  - casual
+  - puzzle
+media:
+  cover: games/slideora-number-puzzle/cover
+  screenshots:
+    - games/slideora-number-puzzle/shot-1
+    - games/slideora-number-puzzle/shot-2
+dates:
+  added: 2026-12-13
+  updated: 2026-12-13
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#506"
