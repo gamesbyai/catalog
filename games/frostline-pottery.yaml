@@ -1,0 +1,44 @@
+slug: frostline-pottery
+title: Frostline Pottery
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://playgama.ai/play/rhxj7zks3m4i4n
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-13
+creator:
+  name: AI Explains AI
+  handle: aiexplainsai-official
+  youtube: "@AIExplainsAI.official"
+made:
+  models: []
+  tools:
+    - codex
+  aiShare: most
+  source: "Creator's submission (issue #510)"
+  evidence: creator
+  notes: We used OpenAI Codex for the Canvas pottery wheel, glaze movement, target
+    scoring and testing. The placement of each band changes the timing of the
+    next release. Glaze five pots in a snowy mountain studio. Match three bands
+    on each spinning piece. The glaze gets faster as you work through the
+    collection. A perfect pot earns 300 points.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - casual
+media:
+  cover: games/frostline-pottery/cover
+  screenshots:
+    - games/frostline-pottery/shot-1
+    - games/frostline-pottery/shot-2
+dates:
+  added: 2026-12-13
+  updated: 2026-12-13
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#510"
