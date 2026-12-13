@@ -1,0 +1,45 @@
+slug: turbo-palms
+title: Turbo Palms
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://playgama.ai/play/476kyay4dcnlxs
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-13
+creator:
+  name: AI Explains AI
+  handle: aiexplainsai-official
+  youtube: "@AIExplainsAI.official"
+made:
+  models: []
+  tools:
+    - codex
+  aiShare: most
+  source: "Creator's submission (issue #508)"
+  evidence: creator
+  notes: OpenAI Codex helped create the JavaScript racing game, draw the traffic,
+    tune lane changes and test steering, saves and recovery. The coastal artwork
+    was generated with AI. Race from sunset to dawn on a three-lane highway.
+    Squeeze between two cars to go invincible and score double. Collect three
+    lightning bolts for another way to charge up. How far can you go with three
+    hearts?
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - arcade
+media:
+  cover: games/turbo-palms/cover
+  screenshots:
+    - games/turbo-palms/shot-1
+    - games/turbo-palms/shot-2
+dates:
+  added: 2026-12-13
+  updated: 2026-12-13
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#508"
