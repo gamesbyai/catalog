@@ -1,0 +1,43 @@
+slug: rooftop-rebound
+title: Rooftop Rebound
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://playgama.ai/play/xmjgh2kwkaxu6m
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-14
+creator:
+  name: AI Explains AI
+  handle: ai-explains-ai
+made:
+  models: []
+  tools:
+    - codex
+  aiShare: most
+  source: "Creator's submission (issue #516)"
+  evidence: creator
+  notes: AI Explains AI used OpenAI Codex to develop this original HTML5 Canvas
+    game in JavaScript, including the automatic bounce, hold-to-glide controls,
+    rooftop layouts and mail pickups. We tested keyboard and touch controls,
+    saves and retries across three browser engines. Guide a courier cat across
+    the skyline. Catch the mail and land on striped awnings for a boost.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - arcade
+media:
+  cover: games/rooftop-rebound/cover
+  screenshots:
+    - games/rooftop-rebound/shot-1
+    - games/rooftop-rebound/shot-2
+dates:
+  added: 2026-12-14
+  updated: 2026-12-14
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#516"
