@@ -1,0 +1,44 @@
+slug: ink-tide
+title: Ink Tide
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://playgama.ai/play/meah4cicvafand
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-14
+creator:
+  name: AI Explains AI
+  handle: ai-explains-ai
+made:
+  models: []
+  tools:
+    - codex
+  aiShare: most
+  source: "Creator's submission (issue #514)"
+  evidence: creator
+  notes: AI Explains AI used OpenAI Codex to develop this original HTML5 Canvas
+    game in JavaScript, including the three-lane movement, safe paths around
+    urchins and four seascapes that appear as you play. We tested keyboard and
+    touch controls, saves and retries across three browser engines. Paint a
+    seascape by dodging urchins. Every safe pass reveals another stripe of the
+    picture.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - arcade
+media:
+  cover: games/ink-tide/cover
+  screenshots:
+    - games/ink-tide/shot-1
+    - games/ink-tide/shot-2
+dates:
+  added: 2026-12-14
+  updated: 2026-12-14
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#514"
