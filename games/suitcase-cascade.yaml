@@ -1,0 +1,43 @@
+slug: suitcase-cascade
+title: Suitcase Cascade
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://playgama.ai/play/rx7bf3swsoexdk
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-14
+creator:
+  name: AI Explains AI
+  handle: ai-explains-ai
+made:
+  models: []
+  tools:
+    - codex
+  aiShare: most
+  source: "Creator's submission (issue #512)"
+  evidence: creator
+  notes: AI Explains AI used OpenAI Codex to develop this original HTML5 Canvas
+    game in JavaScript, including six hand-designed packing puzzles, piece
+    rotation, undo and optional hints. We tested keyboard and touch controls,
+    saves and retries across three browser engines. A camera, a globe and one
+    awkward gap. Can you pack six suitcases without spending a star on hints?
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - puzzle
+media:
+  cover: games/suitcase-cascade/cover
+  screenshots:
+    - games/suitcase-cascade/shot-1
+    - games/suitcase-cascade/shot-2
+dates:
+  added: 2026-12-14
+  updated: 2026-12-14
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#512"
