@@ -1,0 +1,45 @@
+slug: tide-turn
+title: Tide Turn
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://winrogames.com/games/tide-turn
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-15
+creator:
+  name: WinroGames
+  handle: winrogames
+made:
+  models:
+    - claude-sonnet-5-5
+  tools:
+    - claude-code
+  aiShare: most
+  source: "Creator's submission (issue #519)"
+  evidence: creator
+  notes: Claude Code wrote the game code, including the puzzle generator and the
+    solver that checks each par. The WinroGames owner chose the project,
+    reviewed it and published it. The daily puzzles come from an ordinary seeded
+    generator, not from an AI model. The page has ads.
+tech:
+  multiplayer: single
+genres:
+  - puzzle
+media:
+  cover: games/tide-turn/cover
+  screenshots:
+    - games/tide-turn/shot-1
+    - games/tide-turn/shot-2
+dates:
+  added: 2026-12-15
+  updated: 2026-12-15
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#519"
+  uploads:
+    ref: 47e894fd57dec0cd
+    count: 1
