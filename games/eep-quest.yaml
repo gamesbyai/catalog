@@ -1,0 +1,43 @@
+slug: eep-quest
+title: EEP Quest
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://eepquest.com/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-15
+creator:
+  name: EEP Quest
+  handle: eep-quest
+made:
+  models: []
+  tools:
+    - claude-code
+    - cursor
+    - codex
+  aiShare: most
+  source: "Creator's submission (issue #523)"
+  evidence: creator
+  notes: "Built with Cursor, Codex and Claude Code. EEP Quest is a free
+    troll-logic puzzle game in the browser: 20 hand-drawn levels where the
+    obvious answer is always wrong."
+tech:
+  multiplayer: single
+genres:
+  - puzzle
+  - casual
+media:
+  cover: games/eep-quest/cover
+  screenshots:
+    - games/eep-quest/shot-1
+    - games/eep-quest/shot-2
+dates:
+  added: 2026-12-15
+  updated: 2026-12-15
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#523"
