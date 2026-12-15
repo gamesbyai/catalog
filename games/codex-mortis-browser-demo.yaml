@@ -1,0 +1,52 @@
+slug: codex-mortis-browser-demo
+title: CODEX MORTIS - Browser Demo
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://codexmortis.crunchfest.com/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-15
+creator:
+  name: GROLAF
+  handle: crunchfest
+  x: crunchfest
+made:
+  models: []
+  tools:
+    - claude-code
+    - chatgpt
+  aiShare: all
+  source: "Creator's submission (issue #521)"
+  evidence: creator
+  notes: GROLAF made the prototype with Claude Code, then rebuilt it twice. The
+    second rewrite put the gameplay systems in bitECS and rendering in PixiJS.
+    Once GROLAF documented the update order and pointed Claude at working
+    examples, short requests like adding poison could follow the same patterns.
+    Claude Code wrote the code, ChatGPT generated art and GROLAF reviewed the
+    changes and played each fix. The free browser demo shows the core combat.
+    The campaign and Christmas update are in the full Steam version.
+tech:
+  engine: pixijs
+  multiplayer: single
+genres:
+  - action
+  - roguelike
+  - survival
+media:
+  cover: games/codex-mortis-browser-demo/cover
+  screenshots:
+    - games/codex-mortis-browser-demo/shot-1
+    - games/codex-mortis-browser-demo/shot-2
+dates:
+  added: 2026-12-15
+  updated: 2026-12-15
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#521"
+  uploads:
+    ref: 2548215d9649304e
+    count: 3
