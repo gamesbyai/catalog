@@ -1,0 +1,48 @@
+slug: civimax-demo
+title: CIVIMAX Demo
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://bolodev.itch.io/civimax
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-16
+creator:
+  name: BoloDad Games
+  handle: bolodev
+  links:
+    - https://bolodev.itch.io
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: some
+  source: "Creator's submission (issue #531)"
+  evidence: creator
+  notes: I used Claude Code to program CIVIMAX, with AI assistance for art and
+    translations under my direction and review. The game runs in HTML5 Canvas
+    with no live AI generation. In this demo, gather resources through minigames
+    and assign villagers to jobs until you reach the Stone Firepit in Act 1.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - simulation
+  - strategy
+media:
+  cover: games/civimax-demo/cover
+  screenshots:
+    - games/civimax-demo/shot-1
+    - games/civimax-demo/shot-2
+dates:
+  added: 2026-12-16
+  updated: 2026-12-16
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#531"
+  uploads:
+    ref: 3a0d14c8c4b543f7
+    count: 2
