@@ -1,0 +1,41 @@
+slug: vela
+title: Vela
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://playvela.apps.grok.bot/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-16
+creator:
+  name: Oliver's Enterprises
+  handle: oliver-s-enterprises
+made:
+  models: []
+  tools:
+    - grok-build
+  aiShare: most
+  source: "Creator's submission (issue #533)"
+  evidence: creator
+  notes: "Built with the AI coding tool Grok Build. Grok Build wrote essentially
+    all of the code from my descriptions of the game: a neon one-tap rhythm game
+    where you tap or press Space when a flare meets the ring, with combos, Fever
+    and a Daily mode. I described what I wanted and tested how it played."
+tech:
+  multiplayer: single
+genres:
+  - rhythm
+media:
+  cover: games/vela/cover
+  screenshots:
+    - games/vela/shot-1
+    - games/vela/shot-2
+dates:
+  added: 2026-12-16
+  updated: 2026-12-16
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#533"
