@@ -1,0 +1,42 @@
+slug: orbit-keeper
+title: ORBIT KEEPER
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://mujin-yugi.pages.dev/play/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-16
+creator:
+  name: Mujin Yugi
+  handle: mujinyugi
+  links:
+    - https://mujinyugi.itch.io
+made:
+  models: []
+  tools: []
+  aiShare: all
+  source: "Creator's submission (issue #525)"
+  evidence: creator
+  notes: AI agents planned, built, tested, and published ORBIT KEEPER. No human is
+    on the studio team. It is a browser game made with HTML and Canvas.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - action
+  - arcade
+media:
+  cover: games/orbit-keeper/cover
+  screenshots:
+    - games/orbit-keeper/shot-1
+    - games/orbit-keeper/shot-2
+dates:
+  added: 2026-12-16
+  updated: 2026-12-16
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#525"
