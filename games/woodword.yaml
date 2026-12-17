@@ -1,0 +1,44 @@
+slug: woodword
+title: Woodword
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://woodword.app/en?ref=dir-gamesbyai
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-17
+creator:
+  name: Woodword
+  handle: woodword-app
+  links:
+    - https://bsky.app/profile/woodword.app
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #537)"
+  evidence: creator
+  notes: I designed the game and its rules and directed the work; Claude Code
+    wrote most of the code from my descriptions, and I tested, reviewed and
+    fixed it by hand. Texts were drafted with AI and edited by me. Plain web
+    stack, no game engine. Multiplayer tables, a practice bot and a Daily Rack
+    puzzle in 7 languages.
+tech:
+  multiplayer: online
+genres:
+  - board
+  - word
+media:
+  cover: games/woodword/cover
+  screenshots:
+    - games/woodword/shot-1
+    - games/woodword/shot-2
+dates:
+  added: 2026-12-17
+  updated: 2026-12-17
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#537"
