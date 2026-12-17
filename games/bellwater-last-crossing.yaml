@@ -1,0 +1,41 @@
+slug: bellwater-last-crossing
+title: "Bellwater: Last Crossing"
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://bellwater.t1r2g490.chatgpt.site/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-17
+creator:
+  name: Hardcoal Games
+  handle: hardcoal-games
+made:
+  models: []
+  tools:
+    - chatgpt
+  aiShare: most
+  source: "Creator's submission (issue #535)"
+  evidence: creator
+  notes: Hardcoal Games made a three-crossing browser puzzle in HTML, CSS, and
+    JavaScript. ChatGPT helped design and implement the current-tile rule, the
+    browser interface, and on-screen direction controls. The build is free to
+    play without an account.
+tech:
+  multiplayer: single
+genres:
+  - puzzle
+media:
+  cover: games/bellwater-last-crossing/cover
+  screenshots:
+    - games/bellwater-last-crossing/shot-1
+    - games/bellwater-last-crossing/shot-2
+dates:
+  added: 2026-12-17
+  updated: 2026-12-17
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#535"
