@@ -1,0 +1,45 @@
+slug: abyssal-reel
+title: Abyssal Reel
+tagline: Steer a deep-sea hook past hazards, haul rare fish, and unlock Endless Abyss
+description: ""
+play:
+  url: https://playgama.ai/play/2hxljx2yoh3ug6
+  platforms:
+    - browser
+  controls:
+    - Click or tap Cast Hook to time depth bonus
+    - Move mouse, drag on touch, or press A/D and arrow keys to steer
+    - Hold Space or Down arrow to dive faster
+repo: https://github.com/shihebamrii/abyssal-reel
+creator:
+  name: Shiheb Amrii
+  handle: shihebamrii
+  links:
+    - https://github.com/shihebamrii
+  x: shihebamrii
+made:
+  models: []
+  providers:
+    - google
+  tools:
+    - antigravity
+  aiShare: most
+  source: Creator's open repository and X post
+  notes: Built in HTML5 Canvas with six upgradeable boats, 16 marine species, depth contracts, and Endless Abyss mode. Verified keyboard, mouse, and mobile touch resizing across Playables and Playgama test suites.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - arcade
+  - action
+tags:
+  - fishing
+  - html5-canvas
+media:
+  cover: games/abyssal-reel/cover
+dates:
+  added: 2026-12-18
+  updated: 2026-12-18
+status: live
+provenance:
+  foundVia: pr
