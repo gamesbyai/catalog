@@ -1,0 +1,44 @@
+slug: father-mother-genie-spirit-raising-adven
+title: Father & Mother — Genie Spirit Raising Adventure
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://muse.ai/s/shen-deng-jing-ling-wang-zhan-ws6xuxaexc6xsgm/ktHCxpc4vnTJb4ypgFAyeMUGiR4vFpvqhqOL-nlEVm4
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-18
+creator:
+  name: user84736291
+  handle: user84736291
+made:
+  models: []
+  tools:
+    - muse-code
+  aiShare: most
+  source: "Creator's submission (issue #544)"
+  evidence: creator
+  notes: "Built with Muse AI. Free browser raising adventure: wake a genie spirit,
+    care for it, decorate its room, collect postcards and dreams, evolve through
+    hidden routes, and auto-battle endless stages. 8 languages, no download,
+    saves in browser. Tags: idle, clicker, raising sim, virtual pet, adventure,
+    casual."
+tech:
+  multiplayer: single
+genres:
+  - simulation
+  - adventure
+  - casual
+media:
+  cover: games/father-mother-genie-spirit-raising-adven/cover
+  screenshots:
+    - games/father-mother-genie-spirit-raising-adven/shot-1
+    - games/father-mother-genie-spirit-raising-adven/shot-2
+dates:
+  added: 2026-12-18
+  updated: 2026-12-18
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#544"
