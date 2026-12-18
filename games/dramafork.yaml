@@ -1,0 +1,41 @@
+slug: dramafork
+title: DramaFork
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://dramafork.com/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-18
+creator:
+  name: DramaFork
+  handle: dramafork
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #540)"
+  evidence: creator
+  notes: DramaFork Agent turns a story idea into a playable interactive video in
+    one click. Built for writers, directors, and content teams, five specialized
+    agents create branching scripts, characters, storyboards, video scenes, and
+    interaction nodes in one editable workflow ready to playtest and export.
+tech:
+  multiplayer: single
+genres:
+  - shooter
+  - strategy
+media:
+  cover: games/dramafork/cover
+  screenshots:
+    - games/dramafork/shot-1
+    - games/dramafork/shot-2
+dates:
+  added: 2026-12-18
+  updated: 2026-12-18
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#540"
