@@ -1,0 +1,47 @@
+slug: bugs-be-munchin
+title: Bugs Be Munchin
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://www.mazenzwin.com/play
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-18
+creator:
+  name: Mazen Zwin
+  handle: mazenzwin
+  x: mazenzwin
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #542)"
+  evidence: creator
+  notes: "A fast-paced 3D cave FPS playable right in your browser with no install.
+    Built with Astra 6.3 and Godot. iOS App Store version coming soon. Built
+    with GPT-6.3 Astra and Godot over 5+ days of iterative development.
+    Controls: WASD to move, mouse to aim and attack, Space to jump."
+tech:
+  engine: godot
+  multiplayer: single
+genres:
+  - action
+  - shooter
+  - arcade
+media:
+  cover: games/bugs-be-munchin/cover
+  screenshots:
+    - games/bugs-be-munchin/shot-1
+    - games/bugs-be-munchin/shot-2
+dates:
+  added: 2026-12-18
+  updated: 2026-12-18
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#542"
+  uploads:
+    ref: 496db310b1323c51
+    count: 3
