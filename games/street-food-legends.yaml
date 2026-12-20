@@ -1,0 +1,39 @@
+slug: street-food-legends
+title: Street Food Legends
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://games.chinastay.org/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-20
+creator:
+  name: Villanelle Studio
+  handle: villanelle-studio
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #552)"
+  evidence: creator
+  notes: 18 free interactive street-food and ASMR HTML5 mini-games (EN/ZH/JA/ES).
+    Built with AI coding assistance and tuned by hand. Some art/audio assisted
+    with generative AI.
+tech:
+  multiplayer: single
+genres:
+  - casual
+media:
+  cover: games/street-food-legends/cover
+  screenshots:
+    - games/street-food-legends/shot-1
+    - games/street-food-legends/shot-2
+dates:
+  added: 2026-12-20
+  updated: 2026-12-20
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#552"
