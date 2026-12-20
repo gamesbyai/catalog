@@ -1,0 +1,46 @@
+slug: blackhead-removal-game
+title: Blackhead Removal Game
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://blackheadremovalgame.online/?utm_source=gamesbyai.win&utm_medium=referral&utm_campaign=mochi_arcade
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-20
+creator:
+  name: Small Wins Workshop
+  handle: small-wins-workshop
+made:
+  models: []
+  tools:
+    - codex
+  aiShare: most
+  source: "Creator's submission (issue #554)"
+  evidence: creator
+  notes: We used OpenAI Codex to write and refine the JavaScript game logic, SVG
+    animations and touch controls. We chose the five-level progression and
+    tested the timing on mobile layouts, adjusting the green release window and
+    first-play instructions after playtests.
+tech:
+  multiplayer: single
+genres:
+  - simulation
+  - arcade
+  - casual
+media:
+  cover: games/blackhead-removal-game/cover
+  screenshots:
+    - games/blackhead-removal-game/shot-1
+    - games/blackhead-removal-game/shot-2
+dates:
+  added: 2026-12-20
+  updated: 2026-12-20
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#554"
+  uploads:
+    ref: f9d9149a00091e7b
+    count: 1
