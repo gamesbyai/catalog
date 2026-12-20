@@ -1,0 +1,41 @@
+slug: one-breath-the-red-ledger
+title: One Breath · The Red Ledger
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://samurai.creatorscut.org/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-20
+creator:
+  name: Villanelle Studio
+  handle: villanelle-studio
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #548)"
+  evidence: creator
+  notes: "Snowbound samurai duel: 5 fights, 1 HP each. Built with AI coding
+    assistance and tuned by hand. Some art/audio assisted with generative AI."
+tech:
+  multiplayer: single
+genres:
+  - action
+media:
+  cover: games/one-breath-the-red-ledger/cover
+  screenshots:
+    - games/one-breath-the-red-ledger/shot-1
+    - games/one-breath-the-red-ledger/shot-2
+dates:
+  added: 2026-12-20
+  updated: 2026-12-20
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#548"
+  uploads:
+    ref: 3ec8cbd2f58faae1
+    count: 1
