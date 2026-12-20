@@ -1,0 +1,43 @@
+slug: the-christmas-tree-draw-me-home
+title: The Christmas Tree · Draw Me Home
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://christmas.creatorscut.org/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-20
+creator:
+  name: Villanelle Studio
+  handle: villanelle-studio
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #546)"
+  evidence: creator
+  notes: Interactive 3D Three.js snow globe with 5 hidden secrets; exports JPG
+    postcards and playable HTML holiday cards. Built with AI coding assistance
+    and tuned by hand. Some art/audio assisted with generative AI.
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - casual
+media:
+  cover: games/the-christmas-tree-draw-me-home/cover
+  screenshots:
+    - games/the-christmas-tree-draw-me-home/shot-1
+    - games/the-christmas-tree-draw-me-home/shot-2
+dates:
+  added: 2026-12-20
+  updated: 2026-12-20
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#546"
+  uploads:
+    ref: 58866e043184ee12
+    count: 1
