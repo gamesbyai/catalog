@@ -1,0 +1,42 @@
+slug: schulte-table-by-shijie-study
+title: Schulte Table by Shijie Study
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://shijie.study/tools/shuerte
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-21
+creator:
+  name: Shijie Study
+  handle: shijie-study
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: some
+  source: "Creator's submission (issue #559)"
+  evidence: creator
+  notes: Our team chose a number-search exercise for the Shijie Study tool
+    collection. Claude Opus 5.5 helped implement the interactive page. We
+    checked the experience in the browser, including how the grid reads on a
+    small screen. Tap 1 to start, find the other numbers in order and try to
+    beat your time. Grids range from 3×3 to 6×6.
+tech:
+  multiplayer: single
+genres:
+  - puzzle
+media:
+  cover: games/schulte-table-by-shijie-study/cover
+  screenshots:
+    - games/schulte-table-by-shijie-study/shot-1
+    - games/schulte-table-by-shijie-study/shot-2
+dates:
+  added: 2026-12-21
+  updated: 2026-12-21
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#559"
