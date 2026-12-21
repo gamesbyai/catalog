@@ -1,0 +1,42 @@
+slug: air-pool
+title: Air Pool
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://www.spawn.co/@parth4/air-pool
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-21
+creator:
+  name: Parth Shah
+  handle: parth-shah
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #563)"
+  evidence: creator
+  notes: Free 8-ball pool in the browser with touch/mouse or hands-free webcam
+    controls. No shot timers, no cue tax, and 40 stand-up comics roasting your
+    shots across 10 cities. Built and published with Spawn by Parth Shah
+    (@parth4).
+tech:
+  multiplayer: single
+genres:
+  - arcade
+  - casual
+  - sports
+media:
+  cover: games/air-pool/cover
+  screenshots:
+    - games/air-pool/shot-1
+    - games/air-pool/shot-2
+dates:
+  added: 2026-12-21
+  updated: 2026-12-21
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#563"
