@@ -1,0 +1,47 @@
+slug: blackjack-warmup
+title: Blackjack Warmup
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://blackjackwarmup.com/?utm_source=gamesbyai&src=creative
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-21
+creator:
+  name: Blackjack Warmup
+  handle: blackjack-warmup
+made:
+  models: []
+  tools:
+    - codex
+  aiShare: most
+  source: "Creator's submission (issue #561)"
+  evidence: creator
+  notes: Blackjack Warmup is a free card strategy trainer for adults 21+. Play 20
+    freshly shuffled hands. You can lose a hand and still earn full marks for
+    making the right move. The scorecard explains what a different choice was
+    worth on average in practice dollars. No real bets, deposits, cash prizes or
+    cash redemptions. We chose the 20-hand format, the teaching goals and the
+    feedback we wanted after each set. We used OpenAI Codex to build the
+    JavaScript game, check the decision math and test the layouts on different
+    screen sizes.
+tech:
+  multiplayer: single
+genres:
+  - strategy
+  - card
+  - educational
+media:
+  cover: games/blackjack-warmup/cover
+  screenshots:
+    - games/blackjack-warmup/shot-1
+    - games/blackjack-warmup/shot-2
+dates:
+  added: 2026-12-21
+  updated: 2026-12-21
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#561"
