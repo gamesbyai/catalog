@@ -1,0 +1,41 @@
+slug: world-racer-3d
+title: World Racer 3D
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://www.spawn.co/@parth4/world-racer-3d
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-21
+creator:
+  name: Parth Shah
+  handle: parth-shah
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #564)"
+  evidence: creator
+  notes: Free 3D browser street racer across Mumbai's Marine Drive, Shanghai
+    Skyway, and Folsom River Run. Drift the Coupe or jump the Roadster solo or
+    multiplayer with up to 7 friends. Built and published with Spawn by Parth
+    Shah (@parth4).
+tech:
+  multiplayer: online
+genres:
+  - arcade
+  - racing
+media:
+  cover: games/world-racer-3d/cover
+  screenshots:
+    - games/world-racer-3d/shot-1
+    - games/world-racer-3d/shot-2
+dates:
+  added: 2026-12-21
+  updated: 2026-12-21
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#564"
