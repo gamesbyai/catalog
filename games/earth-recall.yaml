@@ -1,0 +1,34 @@
+slug: earth-recall
+title: Earth Recall
+tagline: Name 195 countries from memory and watch them light up on a 3D globe
+description: ""
+play:
+  url: "https://allcountriesquiz.com/"
+  platforms: [browser]
+  controls:
+    - "Type a country and press Enter to light it up"
+    - "Drag to rotate the globe and scroll to zoom"
+    - "Click a country to answer a map question"
+creator:
+  name: Dong237
+  handle: dong237
+  links: ["https://allcountriesquiz.com/"]
+made:
+  models: []
+  providers: [openai]
+  tools: [codex]
+  aiShare: most
+  source: "Creator submission"
+  notes: "I used OpenAI Codex to develop and test the Three.js globe, map controls and quiz logic. The game runs locally in the browser without an AI service during play."
+tech:
+  engine: threejs
+  multiplayer: single
+genres: [educational, trivia, puzzle]
+media:
+  cover: games/earth-recall/cover
+dates:
+  added: 2026-12-22
+  updated: 2026-12-22
+status: live
+provenance:
+  foundVia: pr
