@@ -1,0 +1,56 @@
+slug: bubble-hero-the-five-elements
+title: "Bubble Hero: The Five Elements"
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://dragonarkstudios.itch.io/bubble-hero
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-22
+creator:
+  name: Dragonark Studios
+  handle: dragonarkstudios
+  links:
+    - https://dragonarkstudios.itch.io
+made:
+  models:
+    - claude-opus-5-5
+    - claude-opus-5
+  tools:
+    - claude-code
+  aiShare: most
+  source: "Creator's submission (issue #571)"
+  evidence: creator
+  notes: "We're two people in Colombia. We design the game, set the art direction,
+    playtest and decide what stays. Claude Code writes most of the Unity C#
+    under our direction. Much of the pixel art is drawn by code written with
+    Claude, some of it from AI-generated reference images that we convert and
+    edit; some character art is by a human artist. AI also helps with text and
+    translations. Music by Lyfer; we're still confirming the source of some
+    sound effects. Nothing is generated while you play. The full game is coming
+    to Steam, with a free demo there:
+    https://store.steampowered.com/app/4517050"
+tech:
+  engine: unity
+  multiplayer: single
+genres:
+  - action
+  - casual
+  - survival
+media:
+  cover: games/bubble-hero-the-five-elements/cover
+  screenshots:
+    - games/bubble-hero-the-five-elements/shot-1
+    - games/bubble-hero-the-five-elements/shot-2
+dates:
+  added: 2026-12-22
+  updated: 2026-12-22
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#571"
+  uploads:
+    ref: d873802825e29156
+    count: 3
