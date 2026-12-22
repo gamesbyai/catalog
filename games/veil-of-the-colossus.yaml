@@ -1,0 +1,43 @@
+slug: veil-of-the-colossus
+title: Veil of the Colossus
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://www.seeles.ai/play/856fa721-bfe5-4b8c-8ace-4d28142fce07
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-22
+creator:
+  name: MoonEclipse
+  handle: mooneclipse
+made:
+  models: []
+  tools: []
+  aiShare: all
+  source: "Creator's submission (issue #569)"
+  evidence: creator
+  notes: MoonEclipse handled game planning. Seele AI generated all of the code for
+    this Godot browser game. Development took about two hours. The AI was used
+    during development. The goal is to find three runes in Mistland Valley and
+    rekindle an ancient beacon. The result is a single-player RPG demo that runs
+    on desktop browsers.
+tech:
+  engine: godot
+  multiplayer: single
+genres:
+  - action
+  - adventure
+media:
+  cover: games/veil-of-the-colossus/cover
+  screenshots:
+    - games/veil-of-the-colossus/shot-1
+    - games/veil-of-the-colossus/shot-2
+dates:
+  added: 2026-12-22
+  updated: 2026-12-22
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#569"
