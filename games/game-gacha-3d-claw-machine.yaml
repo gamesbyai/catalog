@@ -1,0 +1,46 @@
+slug: game-gacha-3d-claw-machine
+title: Game Gacha 3D Claw Machine
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://gamegacha.com/embedded/claw-machine/?lang=en&partner=gamesbyai
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-23
+creator:
+  name: 게임가챠
+  handle: creator-573
+made:
+  models: []
+  tools:
+    - codex
+  aiShare: most
+  source: "Creator's submission (issue #573)"
+  evidence: creator
+  notes: We used OpenAI Codex as our main coding tool. It wrote most of the game
+    code, including the unlimited-play version. Three.js renders the cabinet and
+    the 21 plush toys. Rapier handles the physics, so a toy can slip out on the
+    way to the chute. We tested the controls, repeat plays and the collection
+    book. Each plush you catch reveals a different browser game. This edition
+    needs no coins or login.
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - simulation
+  - arcade
+  - casual
+media:
+  cover: games/game-gacha-3d-claw-machine/cover
+  screenshots:
+    - games/game-gacha-3d-claw-machine/shot-1
+    - games/game-gacha-3d-claw-machine/shot-2
+dates:
+  added: 2026-12-23
+  updated: 2026-12-23
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#573"
