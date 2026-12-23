@@ -1,0 +1,51 @@
+slug: funke-und-der-baron-von-kessel
+title: Funke und der Baron von Kessel
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://theplaymint.com/#game-1797997017699
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-23
+creator:
+  name: Schäfer Games
+  handle: theplaymint
+  youtube: "@theplaymint"
+made:
+  models: []
+  tools:
+    - claude-ai
+  aiShare: most
+  source: "Creator's submission (issue #581)"
+  evidence: creator
+  notes: I built Funke with Claude in the Claude app. I described the idea, a
+    match in a steampunk town that's afraid of fire, then played every version
+    and told Claude what to change. The game is HTML and Canvas 2D and runs
+    without an engine. Arrow keys to run and duck, space to jump, space again
+    for a double jump, touch buttons on phones. The link opens the game page on
+    Playmint, my own small arcade. Press play there, no account needed. English
+    and German.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - action
+  - adventure
+  - platformer
+media:
+  cover: games/funke-und-der-baron-von-kessel/cover
+  screenshots:
+    - games/funke-und-der-baron-von-kessel/shot-1
+    - games/funke-und-der-baron-von-kessel/shot-2
+dates:
+  added: 2026-12-23
+  updated: 2026-12-23
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#581"
+  uploads:
+    ref: 9639802f4acb9465
+    count: 1
