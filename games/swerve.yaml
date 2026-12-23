@@ -1,0 +1,48 @@
+slug: swerve
+title: SWERVE
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://theplaymint.com/#game-1797997023060
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-23
+creator:
+  name: Schäfer Games
+  handle: theplaymint
+  youtube: "@theplaymint"
+made:
+  models: []
+  tools:
+    - claude-ai
+  aiShare: most
+  source: "Creator's submission (issue #583)"
+  evidence: creator
+  notes: I built SWERVE with Claude in the Claude app over many rounds of play
+    testing. Claude wrote the HTML and Canvas code, I decided on the features,
+    tested every version on my phone and asked for changes. One tap or the space
+    key changes direction. There are 15 stages with 10 levels each, and the last
+    five are meant to hurt. It's also on Google Play. The link opens the game
+    page on Playmint, my own small arcade. Press play there, no account needed.
+    Best in portrait on a phone.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - action
+  - arcade
+  - casual
+media:
+  cover: games/swerve/cover
+  screenshots:
+    - games/swerve/shot-1
+    - games/swerve/shot-2
+dates:
+  added: 2026-12-23
+  updated: 2026-12-23
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#583"
