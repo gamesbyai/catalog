@@ -1,0 +1,46 @@
+slug: comet-orchard
+title: Comet Orchard
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://comet-orchard.agilemaxim64.chatgpt.site/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-23
+creator:
+  name: Comet Orchard
+  handle: comet-orchard
+made:
+  models: []
+  tools:
+    - codex
+    - chatgpt
+  aiShare: all
+  source: "Creator's submission (issue #575)"
+  evidence: creator
+  notes: The project owner chose the game concept and the playtest goals. ChatGPT
+    and Codex implemented the gravity simulation, HTML5 Canvas playfield,
+    English and Chinese interface, and optional feedback flow. Claude helped
+    brainstorm the design. In First Light, skim halos to score 2,400 in five
+    shots. Your first four shots plant planets. We want to know what players
+    notice before choosing their second angle.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - puzzle
+  - casual
+media:
+  cover: games/comet-orchard/cover
+  screenshots:
+    - games/comet-orchard/shot-1
+    - games/comet-orchard/shot-2
+dates:
+  added: 2026-12-23
+  updated: 2026-12-23
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#575"
