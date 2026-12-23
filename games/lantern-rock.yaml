@@ -1,0 +1,52 @@
+slug: lantern-rock
+title: Lantern Rock
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://7px2p1i27y.brewpage.app/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-23
+creator:
+  name: BrewPage
+  handle: kochetkov-ma
+  links:
+    - https://github.com/kochetkov-ma
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: all
+  source: "Creator's submission (issue #579)"
+  evidence: creator
+  notes: "I run BrewPage, a page hosting service, and wanted a three.js game to
+    offer as a template. I worked out the design and gave the job to an AI
+    assistant (Claude Code, Claude Opus 5.6), which wrote the code, the shaders
+    and the sound code. I tried and tested every version, and after playing I
+    asked for full screen, a leaderboard, lamps you can switch, bosses, day and
+    night, a higher camera, better light and shadows. The sound is played from
+    notes, there are no audio files. The source is open to read:
+    https://brewpage.app/templates/lantern-rock"
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - action
+  - arcade
+media:
+  cover: games/lantern-rock/cover
+  screenshots:
+    - games/lantern-rock/shot-1
+    - games/lantern-rock/shot-2
+dates:
+  added: 2026-12-23
+  updated: 2026-12-23
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#579"
+  uploads:
+    ref: 86a44ea869cc11ed
+    count: 3
