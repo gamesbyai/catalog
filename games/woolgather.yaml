@@ -1,0 +1,50 @@
+slug: woolgather
+title: Woolgather
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://allfree.games/play/woolgather/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-23
+creator:
+  name: AllFree Games
+  handle: atharvayadav77
+  x: atharvayadav77
+made:
+  models: []
+  tools: []
+  aiShare: all
+  source: "Creator's submission (issue #577)"
+  evidence: creator
+  notes: "The code is written by AI coding agents, not by hand. One picture made
+    with an AI image tool set the look, and the agent built the three.js scene
+    in code to match it: meadows, sheep, barns and wool. A person directed it,
+    played the builds and sent back what felt wrong. You are a sheep: eat grass,
+    grow a huge fleece and carry it home before the others shake it loose.
+    Rounds are 90 seconds against three computer sheep on five meadows, or
+    online with 2 to 4 friends by invite link. Free, no ads in this game, no
+    sign-up needed."
+tech:
+  engine: threejs
+  multiplayer: online
+genres:
+  - action
+  - casual
+media:
+  cover: games/woolgather/cover
+  screenshots:
+    - games/woolgather/shot-1
+    - games/woolgather/shot-2
+dates:
+  added: 2026-12-23
+  updated: 2026-12-23
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#577"
+  uploads:
+    ref: f1b0109b40aeeadc
+    count: 1
