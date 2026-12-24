@@ -1,0 +1,48 @@
+slug: paper-boat-block-puzzle
+title: Paper Boat Block Puzzle
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://blockpuzzle-torture.com/paper-cove
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-24
+creator:
+  name: Block Puzzle Torture
+  handle: block-puzzle-torture
+made:
+  models: []
+  tools:
+    - codex
+  aiShare: most
+  source: "Creator's submission (issue #591)"
+  evidence: creator
+  notes: We designed the puzzle around a paper boat and a rule that is easy to
+    miss. Reaching the flag is only half the job. Every open water tile has to
+    connect to the boat by its edges. We used Codex to implement garden
+    rotation, drag-and-drop placement and a flood-fill check in JavaScript. We
+    tested layouts and touch controls on different screen sizes. The Daily board
+    and first three levels are free without an account. Levels 4–32 are a
+    separate pack.
+tech:
+  multiplayer: single
+genres:
+  - puzzle
+  - casual
+media:
+  cover: games/paper-boat-block-puzzle/cover
+  screenshots:
+    - games/paper-boat-block-puzzle/shot-1
+    - games/paper-boat-block-puzzle/shot-2
+dates:
+  added: 2026-12-24
+  updated: 2026-12-24
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#591"
+  uploads:
+    ref: 71fa6b9e60b6b9b6
+    count: 2
