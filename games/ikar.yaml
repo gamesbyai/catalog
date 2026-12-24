@@ -1,0 +1,50 @@
+slug: ikar
+title: Ikar
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://ikar.xtrslab.com/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-24
+repo: https://github.com/nikb12e/ikar
+creator:
+  name: Nik Bogataj
+  handle: xtrs12e
+  x: xtrs12e
+made:
+  models: []
+  tools:
+    - claude-ai
+  aiShare: most
+  source: "Creator's submission (issue #585)"
+  evidence: creator
+  notes: "Claude wrote most of the code from my ideas, requests and testing: the
+    streamed Earth, the flight physics, the combat, the online rooms and the
+    cockpits. I decided what the game should be, flew every version and sent
+    back what was wrong. The aircraft models are not AI-made, most come from the
+    open source FlightGear community. Terrain, imagery, buildings and air
+    traffic are real public data. Version 1.0 came out on 22 December 2026."
+tech:
+  engine: threejs
+  multiplayer: online
+genres:
+  - action
+  - simulation
+media:
+  cover: games/ikar/cover
+  screenshots:
+    - games/ikar/shot-1
+    - games/ikar/shot-2
+dates:
+  added: 2026-12-24
+  updated: 2026-12-24
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#585"
+  uploads:
+    ref: 63bf621f31f70636
+    count: 1
