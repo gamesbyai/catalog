@@ -1,0 +1,49 @@
+slug: xmasclash-snowfall-street-gift-hunt
+title: XmasClash — Snowfall Street Gift Hunt
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://xmasclash.com/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-24
+creator:
+  name: freebuf
+  handle: freebuf
+made:
+  models: []
+  tools:
+    - codex
+  aiShare: most
+  source: "Creator's submission (issue #595)"
+  evidence: creator
+  notes: "Built with Codex, which generated most of the code for this 3D browser
+    game. I designed the gameplay and tuned it by hand. Explore a snowy
+    Christmas street, collect weapons and supplies, drive vehicles and recruit
+    robot teammates. Explore the mountains and tunnels to complete every
+    mission. Your villa base and rooftop helicopter await! Free 3D browser
+    action shooter, playable directly in the browser with no download. Controls:
+    WASD/Arrow keys to move, Space to jump, hold C to crouch, Left-click to
+    shoot, V to enter/exit vehicles."
+tech:
+  multiplayer: single
+genres:
+  - action
+  - shooter
+media:
+  cover: games/xmasclash-snowfall-street-gift-hunt/cover
+  screenshots:
+    - games/xmasclash-snowfall-street-gift-hunt/shot-1
+    - games/xmasclash-snowfall-street-gift-hunt/shot-2
+dates:
+  added: 2026-12-24
+  updated: 2026-12-24
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#595"
+  uploads:
+    ref: 546bf45256c2ed33
+    count: 1
