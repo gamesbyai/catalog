@@ -1,0 +1,43 @@
+slug: strada-passo-sera
+title: Strada Passo Sera
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://play.stradapassosera.com/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-24
+repo: https://github.com/Leonxlnx/Strada
+creator:
+  name: Leon Lin and Strada contributors
+  handle: leon-lin-and-strada-contributors
+made:
+  models: []
+  tools: []
+  aiShare: some
+  source: "Creator's submission (issue #599)"
+  evidence: creator
+  notes: "Leon Lin publicly described 48 hours of building with GPT-6.3 Astra
+    Persistent. The source kit uses Three.js and documents procedural terrain
+    and editable Blender scenes. The exact percentage of AI-written code is not
+    disclosed. This URL is an independently hosted MIT-licensed build. Original
+    author announcement: https://x.com/LexnLin/status/2132279413462974506"
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - simulation
+media:
+  cover: games/strada-passo-sera/cover
+  screenshots:
+    - games/strada-passo-sera/shot-1
+    - games/strada-passo-sera/shot-2
+dates:
+  added: 2026-12-24
+  updated: 2026-12-24
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#599"
