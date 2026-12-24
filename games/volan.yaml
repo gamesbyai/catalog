@@ -1,0 +1,49 @@
+slug: volan
+title: Volan
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://volan.xtrslab.com/?lang=en
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-24
+creator:
+  name: Nik Bogataj
+  handle: xtrs12e
+  x: xtrs12e
+made:
+  models: []
+  tools:
+    - claude-ai
+  aiShare: most
+  source: "Creator's submission (issue #589)"
+  evidence: creator
+  notes: "Claude wrote most of the code from my ideas, requests and testing: the
+    car physics, the traffic, the weather and the way towns are built from data.
+    I drove the roads I know in real life and sent back what was wrong. The car
+    models are not AI-made. Roads and houses come from OpenStreetMap, terrain
+    and imagery from Slovenian public data. There are taxi jobs, deliveries,
+    time trials and a driving test."
+tech:
+  engine: threejs
+  multiplayer: online
+genres:
+  - simulation
+  - racing
+media:
+  cover: games/volan/cover
+  screenshots:
+    - games/volan/shot-1
+    - games/volan/shot-2
+dates:
+  added: 2026-12-24
+  updated: 2026-12-24
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#589"
+  uploads:
+    ref: 92d2e7870d18ce27
+    count: 1
