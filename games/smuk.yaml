@@ -1,0 +1,49 @@
+slug: smuk
+title: Smuk
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://smuk.xtrslab.com/?lang=en
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-24
+creator:
+  name: Nik Bogataj
+  handle: xtrs12e
+  x: xtrs12e
+made:
+  models: []
+  tools:
+    - claude-ai
+  aiShare: most
+  source: "Creator's submission (issue #587)"
+  evidence: creator
+  notes: "Claude wrote most of the code from my ideas, requests and testing: the
+    snow, the ski physics, the lifts, the crowds and the online rooms. I chose
+    the resorts, skied every version and sent back what did not feel right. The
+    mountains are not generated, they come from public lidar scans, and the
+    pistes and lifts from OpenStreetMap. The weather is live. You can race the
+    clock, ski a terrain park or join friends in one room."
+tech:
+  engine: threejs
+  multiplayer: online
+genres:
+  - simulation
+  - sports
+media:
+  cover: games/smuk/cover
+  screenshots:
+    - games/smuk/shot-1
+    - games/smuk/shot-2
+dates:
+  added: 2026-12-24
+  updated: 2026-12-24
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#587"
+  uploads:
+    ref: 62bdf2f849fd18e7
+    count: 2
