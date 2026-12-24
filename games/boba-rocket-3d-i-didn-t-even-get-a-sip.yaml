@@ -1,0 +1,45 @@
+slug: boba-rocket-3d-i-didn-t-even-get-a-sip
+title: Boba Rocket 3D - I Didn't Even Get a Sip
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://funigames.com/en/boba-rocket
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-24
+creator:
+  name: FUNI Games (Lea)
+  handle: funi-games-lea
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: all
+  source: "Creator's submission (issue #597)"
+  evidence: creator
+  notes: "Made with AI by FUNI Games (Lea) using Claude Code, with Three.js for
+    the 3D scene. AI wrote the gameplay code: milk-tea and soda physics, the
+    sealing and shaking interaction, the lid stab, and the cat launch sequence
+    past Taipei 101; art direction, tuning and play-testing were done by hand.
+    Free to play in the browser, no download and no sign-up. Contact for review
+    updates: funigames@funigames.com"
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - simulation
+  - casual
+media:
+  cover: games/boba-rocket-3d-i-didn-t-even-get-a-sip/cover
+  screenshots:
+    - games/boba-rocket-3d-i-didn-t-even-get-a-sip/shot-1
+    - games/boba-rocket-3d-i-didn-t-even-get-a-sip/shot-2
+dates:
+  added: 2026-12-24
+  updated: 2026-12-24
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#597"
