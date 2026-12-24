@@ -1,0 +1,50 @@
+slug: oathmarch-wars-of-the-broken-crown
+title: "Oathmarch: Wars of the Broken Crown"
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://oathmarch.pages.dev/play
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-24
+creator:
+  name: Little Dungeons
+  handle: fortangaming558
+  youtube: "@fortangaming558"
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: most
+  source: "Creator's submission (issue #601)"
+  evidence: creator
+  notes: "Code, pictures and sounds were made mainly with generative AI. An AI
+    agent running in Claude Code has built every version since 1.6 for the
+    developer: it writes the code, plays hundreds of simulated campaigns and
+    battles to check the balance, runs browser tests before each release and
+    writes this listing too. We do not list the models because we cannot confirm
+    which were used for the first versions. The engine is our own, on WebGL 2.
+    The developer sets the direction and approves the videos."
+tech:
+  engine: webgl
+  multiplayer: single
+genres:
+  - simulation
+  - strategy
+media:
+  cover: games/oathmarch-wars-of-the-broken-crown/cover
+  screenshots:
+    - games/oathmarch-wars-of-the-broken-crown/shot-1
+    - games/oathmarch-wars-of-the-broken-crown/shot-2
+dates:
+  added: 2026-12-24
+  updated: 2026-12-24
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#601"
+  uploads:
+    ref: 3dfcb273082bf47e
+    count: 3
