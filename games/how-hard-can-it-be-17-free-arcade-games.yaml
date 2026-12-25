@@ -1,0 +1,45 @@
+slug: how-hard-can-it-be-17-free-arcade-games
+title: How Hard Can It Be? – 17 Free Arcade Games
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://arcade.creatorscut.org/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-25
+creator:
+  name: Villanelle Studio
+  handle: villanelle-studio
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #611)"
+  evidence: creator
+  notes: Retro pixel arcade hub with 17 free HTML5 Canvas 2D mini-games by
+    Villanelle Studio, built with AI assistance (AI-assisted development).
+    Instant play in browser, no downloads. English only. Finish any single round
+    to unlock a hidden Easter egg in the top-left corner!
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - arcade
+  - casual
+media:
+  cover: games/how-hard-can-it-be-17-free-arcade-games/cover
+  screenshots:
+    - games/how-hard-can-it-be-17-free-arcade-games/shot-1
+    - games/how-hard-can-it-be-17-free-arcade-games/shot-2
+dates:
+  added: 2026-12-25
+  updated: 2026-12-25
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#611"
+  uploads:
+    ref: bdacf0ab1519847f
+    count: 1
