@@ -1,0 +1,41 @@
+slug: jiggle-drop
+title: Jiggle Drop
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://stuffthatslaps.com/jiggledrop
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-25
+creator:
+  name: Knowmad (Vadim Kozlov)
+  handle: knowmad-vadim-kozlov
+made:
+  models: []
+  tools:
+    - cursor
+  aiShare: most
+  source: "Creator's submission (issue #603)"
+  evidence: creator
+  notes: Built by Knowmad with AI coding tools; the art, sound and music were made
+    with AI. Nearly all of the JavaScript/Canvas code was AI-written.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - arcade
+  - casual
+media:
+  cover: games/jiggle-drop/cover
+  screenshots:
+    - games/jiggle-drop/shot-1
+    - games/jiggle-drop/shot-2
+dates:
+  added: 2026-12-25
+  updated: 2026-12-25
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#603"
