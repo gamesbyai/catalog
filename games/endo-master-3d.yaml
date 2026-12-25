@@ -1,0 +1,48 @@
+slug: endo-master-3d
+title: Endo Master 3D
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://endo-master-claude.hyperdoctor.app/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-25
+creator:
+  name: Sungwoong Jung, MD
+  handle: sungwoongjung
+  x: sungwoongjung
+made:
+  models: []
+  tools:
+    - claude-code
+    - codex
+  aiShare: all
+  source: "Creator's submission (issue #607)"
+  evidence: creator
+  notes: "Claude Code (Anthropic) and Codex (OpenAI) each built a full build from
+    the same clinical spec; the public game is the Claude build. I am a GI
+    endoscopist in Seoul: I wrote the spec, exam logic and scoring, the
+    loop-resistance numbers and the medical wording, and tested every change on
+    desktop and phone. The code and the 10 language translations were written
+    with those tools; no image or audio files ship. Stylised arcade game, not a
+    medical device."
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - simulation
+  - arcade
+media:
+  cover: games/endo-master-3d/cover
+  screenshots:
+    - games/endo-master-3d/shot-1
+    - games/endo-master-3d/shot-2
+dates:
+  added: 2026-12-25
+  updated: 2026-12-25
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#607"
