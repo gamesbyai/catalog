@@ -1,0 +1,53 @@
+slug: spellchain-idle-rpg
+title: Spellchain｜Idle RPG
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://spellchain.web.app/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-25
+creator:
+  name: Matteo
+  handle: spellchainn
+  x: Spellchainn
+made:
+  models:
+    - claude-opus-5-5
+    - gpt-6-astra
+  tools:
+    - claude-code
+    - claude-ai
+    - chatgpt
+  aiShare: most
+  source: "Creator's submission (issue #609)"
+  evidence: creator
+  notes: "I'm not a programmer. I describe what I want and Claude Code writes the
+    code. The pictures are made with ChatGPT, and Claude helped with the
+    animations, effects and texts. What I do myself: I decide how the heroes,
+    worlds and bosses should be, I choose the pictures, I play it every day, and
+    I send things back until they feel right. A lot of things got sent back."
+tech:
+  engine: webgl
+  multiplayer: online
+genres:
+  - simulation
+  - adventure
+  - casual
+media:
+  cover: games/spellchain-idle-rpg/cover
+  screenshots:
+    - games/spellchain-idle-rpg/shot-1
+    - games/spellchain-idle-rpg/shot-2
+dates:
+  added: 2026-12-25
+  updated: 2026-12-25
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#609"
+  uploads:
+    ref: 32bc2a2f29c9a2dc
+    count: 3
