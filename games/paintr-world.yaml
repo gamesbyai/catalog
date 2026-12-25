@@ -1,0 +1,44 @@
+slug: paintr-world
+title: Paintr.World
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://paintr.world/?utm_source=gamesbyai&utm_medium=directory&utm_campaign=v3_directories
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-25
+creator:
+  name: Paintr.World
+  handle: paintr-world
+made:
+  models: []
+  tools:
+    - cursor
+    - grok-build
+  aiShare: most
+  source: "Creator's submission (issue #613)"
+  evidence: creator
+  notes: "Built with AI coding tools Grok Build and Cursor. A shared 500x200 pixel
+    wall you paint together in your browser: pick a color and paint tiles; other
+    people's tiles appear on the same wall. There is no win or lose. Guests get
+    25 free tiles a week with no signup; signing in with Google or X gives 100
+    more. Free."
+tech:
+  multiplayer: online
+genres:
+  - casual
+  - sandbox
+media:
+  cover: games/paintr-world/cover
+  screenshots:
+    - games/paintr-world/shot-1
+    - games/paintr-world/shot-2
+dates:
+  added: 2026-12-25
+  updated: 2026-12-25
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#613"
