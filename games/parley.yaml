@@ -1,0 +1,42 @@
+slug: parley
+title: Parley
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://parley.salir.one/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-25
+creator:
+  name: Oleksandr Kucherenko
+  handle: oleksandr-kucherenko
+made:
+  models: []
+  tools:
+    - chatgpt
+  aiShare: some
+  source: "Creator's submission (issue #617)"
+  evidence: creator
+  notes: What if you turned negotiation into a card game? 64 scenarios,
+    seller/buyer roles, vs computer or live opponent, 5-round matches, EN/SV/RU.
+    Free browser game, no account. Built with AI coding assistance; design and
+    playtesting done by hand.
+tech:
+  multiplayer: online
+genres:
+  - simulation
+  - strategy
+media:
+  cover: games/parley/cover
+  screenshots:
+    - games/parley/shot-1
+    - games/parley/shot-2
+dates:
+  added: 2026-12-25
+  updated: 2026-12-25
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#617"
