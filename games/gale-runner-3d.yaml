@@ -1,0 +1,46 @@
+slug: gale-runner-3d
+title: Gale Runner 3D
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://airplane-in-flight.ai.studio/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-25
+creator:
+  name: sh11.king
+  handle: sh11-king
+made:
+  models: []
+  tools:
+    - google-ai-studio
+  aiShare: most
+  source: "Creator's submission (issue #615)"
+  evidence: creator
+  notes: Built with Google AI Studio (Gemini) and Three.js; interactive 3D
+    airplane ring-runner arcade game designed, tuned, and tested by sh11.king.
+    100 courses, 15 regions, 31 planes, 11 modes; works offline on desktop and
+    mobile.
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - action
+  - arcade
+media:
+  cover: games/gale-runner-3d/cover
+  screenshots:
+    - games/gale-runner-3d/shot-1
+    - games/gale-runner-3d/shot-2
+dates:
+  added: 2026-12-25
+  updated: 2026-12-25
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#615"
+  uploads:
+    ref: 7e3ef80fb903a78d
+    count: 2
