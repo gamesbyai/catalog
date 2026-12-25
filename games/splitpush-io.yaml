@@ -1,0 +1,55 @@
+slug: splitpush-io
+title: Splitpush.io
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://splitpush.io/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-25
+creator:
+  name: Splitpush.io
+  handle: splitpushio
+  x: splitpushio
+made:
+  models: []
+  tools:
+    - codex
+  aiShare: some
+  source: "Creator's submission (issue #619)"
+  evidence: creator
+  notes: >-
+    I started Splitpush.io by hand in 2022 with a black dot that moved around
+    the screen. I came back to it with Codex to work on multiplayer, touch
+    controls and the upgrades. I playtest the builds and change the ones that
+    feel bad.
+
+
+    It’s a free 2v2 browser MOBA with two lanes. Invite a friend, break four
+    towers and destroy the enemy core. Try Vector. You start as a triangle with
+    one gun and can end up firing five bullets out of each corner at once. You
+    can play as a guest and bots fill open spots.
+tech:
+  engine: canvas
+  multiplayer: online
+genres:
+  - action
+  - strategy
+  - io
+media:
+  cover: games/splitpush-io/cover
+  screenshots:
+    - games/splitpush-io/shot-1
+    - games/splitpush-io/shot-2
+dates:
+  added: 2026-12-25
+  updated: 2026-12-25
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#619"
+  uploads:
+    ref: ba0eb3f431dba458
+    count: 3
