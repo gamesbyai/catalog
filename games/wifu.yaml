@@ -1,0 +1,38 @@
+slug: wifu
+title: wifu
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://github.com/you/game
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-26
+creator:
+  name: jacku
+  handle: jacku
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #631)"
+  evidence: creator
+  notes: make a sexual game in which we can tourcher any anmia girl with different
+    methods and make it real
+tech:
+  multiplayer: single
+genres:
+  - casual
+media:
+  cover: games/wifu/cover
+  screenshots:
+    - games/wifu/shot-1
+    - games/wifu/shot-2
+dates:
+  added: 2026-12-26
+  updated: 2026-12-26
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#631"
