@@ -1,0 +1,45 @@
+slug: glyph-mooring
+title: Glyph Mooring
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://aftertriage-studio-tools.deed.page/games/glyph-mooring/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-26
+creator:
+  name: After Triage Studio
+  handle: aftertriage
+  links:
+    - https://aftertriage.itch.io
+made:
+  models: []
+  tools:
+    - chatgpt
+  aiShare: most
+  source: "Creator's submission (issue #627)"
+  evidence: creator
+  notes: "Glyph Mooring is a single-player grid puzzle: guide a small skiff, move
+    cargo to its matching berth, and dock within the move target. It has
+    keyboard and touch controls, and a text-board mode. After Triage Studio
+    built the original game with ChatGPT-assisted code and original programmatic
+    visuals. The public build is plain HTML, CSS and JavaScript. The free
+    browser game is separate from the optional paid editable source edition."
+tech:
+  multiplayer: single
+genres:
+  - puzzle
+media:
+  cover: games/glyph-mooring/cover
+  screenshots:
+    - games/glyph-mooring/shot-1
+    - games/glyph-mooring/shot-2
+dates:
+  added: 2026-12-26
+  updated: 2026-12-26
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#627"
