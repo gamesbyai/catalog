@@ -1,0 +1,46 @@
+slug: the-bride-on-side-b
+title: The Bride on Side B
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://sentencerecord.itch.io/the-bride-on-side-b
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-26
+creator:
+  name: SentenceRecord (Eloy Muros)
+  handle: sentencerecord
+  links:
+    - https://sentencerecord.itch.io
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #639)"
+  evidence: creator
+  notes: Made with AI assistance (code, writing, images, translations, and
+    voices), reviewed and edited by the developer before release. AI tools
+    helped with code, writing, images, translations and voices; I designed,
+    reviewed and edited everything by hand before release.
+tech:
+  multiplayer: single
+genres:
+  - horror
+  - visual-novel
+media:
+  cover: games/the-bride-on-side-b/cover
+  screenshots:
+    - games/the-bride-on-side-b/shot-1
+    - games/the-bride-on-side-b/shot-2
+dates:
+  added: 2026-12-26
+  updated: 2026-12-26
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#639"
+  uploads:
+    ref: 5afe3aaffdcf8b57
+    count: 3
