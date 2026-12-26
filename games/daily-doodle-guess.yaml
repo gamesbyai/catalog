@@ -1,0 +1,43 @@
+slug: daily-doodle-guess
+title: Daily Doodle Guess
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://doodlegames.org/games/daily-doodle-guess/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-26
+creator:
+  name: DoodleGames
+  handle: doodlegames
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: all
+  source: "Creator's submission (issue #633)"
+  evidence: creator
+  notes: Claude Code wrote the game code, the word list, the example shapes and
+    the texts. Everyone gets the same six words each day and 20 seconds to draw
+    each one while the computer tries to guess it. The game is plain JavaScript
+    on an HTML canvas.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - puzzle
+  - casual
+media:
+  cover: games/daily-doodle-guess/cover
+  screenshots:
+    - games/daily-doodle-guess/shot-1
+    - games/daily-doodle-guess/shot-2
+dates:
+  added: 2026-12-26
+  updated: 2026-12-26
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#633"
