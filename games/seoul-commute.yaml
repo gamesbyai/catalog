@@ -1,0 +1,46 @@
+slug: seoul-commute
+title: 출퇴근 - 서울·경기 (Seoul Commute)
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://promptgongbang.itch.io/commute-seoul
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-26
+creator:
+  name: Jang Hwanyeob — Prompt Gongbang (프롬프트공방)
+  handle: promptgongbang
+  links:
+    - https://promptgongbang.itch.io
+made:
+  models: []
+  tools:
+    - claude-ai
+  aiShare: all
+  source: "Creator's submission (issue #623)"
+  evidence: creator
+  notes: I cannot code. I told Claude (Anthropic) what to build in Korean, by
+    voice and in writing, and Claude wrote the code and the in-game text over
+    three days; I chose the real homes, workplaces, routes and timetables,
+    reviewed everything and tested. Some in-game ad images and station
+    announcement voices were made with AI. Maps, timetables and some models and
+    sounds are open data. 3D commute sim for Windows PC, free, v1.0.1 released
+    25 Dec 2026 on itch.io.
+tech:
+  multiplayer: single
+genres:
+  - simulation
+media:
+  cover: games/seoul-commute/cover
+  screenshots:
+    - games/seoul-commute/shot-1
+    - games/seoul-commute/shot-2
+dates:
+  added: 2026-12-26
+  updated: 2026-12-26
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#623"
