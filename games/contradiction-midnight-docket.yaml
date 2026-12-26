@@ -1,0 +1,55 @@
+slug: contradiction-midnight-docket
+title: "CONTRADICTION: Midnight Docket"
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://sentencerecord.itch.io/contradiction-interrogation-deckbuilder
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-26
+creator:
+  name: SentenceRecord (Eloy Muros)
+  handle: sentencerecord
+  links:
+    - https://sentencerecord.itch.io
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #637)"
+  evidence: creator
+  notes: >-
+    Free browser demo: noir interrogation roguelike deckbuilder. Cards are
+    evidence; break a suspect's alibi before Credibility runs out.
+
+    Full: Drain Composure by attacking their timeline or placing them elsewhere;
+    v10 hard suspects and bosses change their story when broken. Demo: Nights
+    1-2 (30 suspects, 100 cards). Full game $7.99 ($3.99 until Jan 5, 2027): 3
+    nights, 45 suspects, 150 cards, 18 events, 3 endings, 5 challenges, 4 decks.
+    7 text languages; EN/ES voices.
+
+    Made with AI assistance (code, writing, images, video, translations,
+    voices); design and balance tested by a human.
+tech:
+  multiplayer: single
+genres:
+  - strategy
+  - card
+  - roguelike
+media:
+  cover: games/contradiction-midnight-docket/cover
+  screenshots:
+    - games/contradiction-midnight-docket/shot-1
+    - games/contradiction-midnight-docket/shot-2
+dates:
+  added: 2026-12-26
+  updated: 2026-12-26
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#637"
+  uploads:
+    ref: 297ddeeec9d003f0
+    count: 2
