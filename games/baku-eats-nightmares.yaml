@@ -1,0 +1,48 @@
+slug: baku-eats-nightmares
+title: Baku Eats Nightmares
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://dldlstjq1212-spec.github.io/luciddreamhero/baku/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-26
+creator:
+  name: islee studio
+  handle: dldlstjq1212-spec
+  links:
+    - https://dldlstjq1212-spec.itch.io
+made:
+  models: []
+  tools:
+    - claude-code
+    - codex
+  aiShare: all
+  source: "Creator's submission (issue #629)"
+  evidence: creator
+  notes: "Claude Code designed the rules, wrote the plain JavaScript canvas code
+    and tuned the difficulty by running automated test games. Codex drew the
+    sprite sheet. The idea comes from Japanese folklore: the baku eats
+    nightmares, and on New Year night you want to dream of Mt. Fuji, a hawk and
+    an eggplant. It is a free companion to our Android RPG, Lucid Dream Hero,
+    and the page links to it."
+tech:
+  multiplayer: single
+genres:
+  - action
+  - arcade
+  - casual
+media:
+  cover: games/baku-eats-nightmares/cover
+  screenshots:
+    - games/baku-eats-nightmares/shot-1
+    - games/baku-eats-nightmares/shot-2
+dates:
+  added: 2026-12-26
+  updated: 2026-12-26
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#629"
