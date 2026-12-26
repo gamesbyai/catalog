@@ -1,0 +1,48 @@
+slug: suneater
+title: SUNEATER
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://suneater.huutran.dev/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-26
+creator:
+  name: Huu Tran
+  handle: michaelh1203
+  x: MichaelH1203
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #621)"
+  evidence: creator
+  notes: "Built with Three.js (WebGL) and Claude Opus 5.6, which wrote most of the
+    code from my prompts: the 3D scenes and ships, laser combat, energy shields,
+    enemy waves and the Moon map. I directed the design, playtested, and tuned
+    gameplay balance, controls and mobile touch support by hand. Runs in the
+    browser on desktop and mobile with no install."
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - action
+  - shooter
+  - arcade
+media:
+  cover: games/suneater/cover
+  screenshots:
+    - games/suneater/shot-1
+    - games/suneater/shot-2
+dates:
+  added: 2026-12-26
+  updated: 2026-12-26
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#621"
+  uploads:
+    ref: 47da14ee17ee7212
+    count: 3
