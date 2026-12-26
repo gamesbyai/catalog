@@ -1,0 +1,46 @@
+slug: gulliver-s-travels-3d-browser-adventure
+title: Gulliver's Travels – 3D Browser Adventure
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://gulliver.creatorscut.org/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-26
+creator:
+  name: Villanelle Studio (villanelle)
+  handle: villanelle-studio-villanelle
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #635)"
+  evidence: creator
+  notes: "I built this solo in Godot and exported it as a single-thread HTML5
+    build. I used generative AI tools to assist with code, EN/ZH/JA/ES
+    localization and some assets, and I designed the chapters, tuning and story
+    adaptation myself. It's a free 3D adaptation of Swift's novel: 4 voyages, 29
+    chapters, Lilliput, a giant-cat tabletop escape and a rooftop time trial,
+    playable on desktop or mobile."
+tech:
+  engine: godot
+  multiplayer: single
+genres:
+  - adventure
+media:
+  cover: games/gulliver-s-travels-3d-browser-adventure/cover
+  screenshots:
+    - games/gulliver-s-travels-3d-browser-adventure/shot-1
+    - games/gulliver-s-travels-3d-browser-adventure/shot-2
+dates:
+  added: 2026-12-26
+  updated: 2026-12-26
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#635"
+  uploads:
+    ref: 331f55606fb969f2
+    count: 1
