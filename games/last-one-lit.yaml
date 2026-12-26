@@ -1,0 +1,51 @@
+slug: last-one-lit
+title: Last One Lit
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://ultimoaceso.com.br/en?v=gamesbyai
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-26
+creator:
+  name: Último Aceso
+  handle: ultimoaceso
+  links:
+    - https://instagram.com/ultimoaceso
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: all
+  source: "Creator's submission (issue #625)"
+  evidence: creator
+  notes: "Claude Code wrote all of it: the game code, the drawing and the sound.
+    It is plain JavaScript on a 2D canvas in one file, with no engine and no
+    image assets. A person in Brazil set the direction, threw out the first idea
+    and sent feedback after playing. The other 63 matches are simulated. Some of
+    their scores come from anonymous plays of the same tests. A new daily room
+    opens at midnight, local time, and a party mode passes one phone around 2 to
+    8 people."
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - arcade
+  - casual
+media:
+  cover: games/last-one-lit/cover
+  screenshots:
+    - games/last-one-lit/shot-1
+    - games/last-one-lit/shot-2
+dates:
+  added: 2026-12-26
+  updated: 2026-12-26
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#625"
+  uploads:
+    ref: b7ac376639456fc6
+    count: 3
