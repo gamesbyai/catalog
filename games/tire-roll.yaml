@@ -1,0 +1,48 @@
+slug: tire-roll
+title: Tire Roll
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://stuffthatslaps.com/games/tire-roll
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-27
+creator:
+  name: Knowmad / Stuff That Slaps
+  handle: stuffthatslaps
+  links:
+    - https://stuffthatslaps.itch.io
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #658)"
+  evidence: creator
+  notes: "Built by Knowmad with AI coding tools; the art, sound and music were
+    made with AI. A 3D browser game about rolling a spare tire down a very long
+    hill: aim, hold for a harder push, and watch real physics carry it past
+    ramps, fireworks, goats and cows. Daily and all-time leaderboards. Free, no
+    ads, no account."
+tech:
+  multiplayer: single
+genres:
+  - action
+  - arcade
+  - casual
+media:
+  cover: games/tire-roll/cover
+  screenshots:
+    - games/tire-roll/shot-1
+    - games/tire-roll/shot-2
+dates:
+  added: 2026-12-27
+  updated: 2026-12-27
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#658"
+  uploads:
+    ref: cbab1cc9e086097c
+    count: 3
