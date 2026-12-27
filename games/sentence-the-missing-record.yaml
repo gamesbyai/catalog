@@ -1,0 +1,48 @@
+slug: sentence-the-missing-record
+title: "SENTENCE: The Missing Record"
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://sentencerecord.itch.io/the-missing-record
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-27
+creator:
+  name: SentenceRecord
+  handle: sentencerecord
+  links:
+    - https://sentencerecord.itch.io
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #654)"
+  evidence: creator
+  notes: "Made with AI assistance across code, writing, art, translations, and
+    synthetic voices (EN/ES), as disclosed on the itch.io page. Detective
+    mystery / deduction puzzle: free browser HTML5 prologue demo plus full
+    release on itch.io. Desktop: Windows, macOS, Linux. Languages: EN, ES, JA,
+    KO, RU, ZH-Hans, ZH-Hant."
+tech:
+  multiplayer: single
+genres:
+  - puzzle
+  - adventure
+  - visual-novel
+media:
+  cover: games/sentence-the-missing-record/cover
+  screenshots:
+    - games/sentence-the-missing-record/shot-1
+    - games/sentence-the-missing-record/shot-2
+dates:
+  added: 2026-12-27
+  updated: 2026-12-27
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#654"
+  uploads:
+    ref: d442889cbcbaa0c4
+    count: 3
