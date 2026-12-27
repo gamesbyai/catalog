@@ -1,0 +1,49 @@
+slug: relic-survivors-eternal-siege
+title: "Relic Survivors: Eternal Siege"
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://relicsurvivors.com/demo/?s=directorio
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-27
+creator:
+  name: Fran (Relic Survivors)
+  handle: fran-relic-survivors
+made:
+  models: []
+  tools:
+    - claude-ai
+  aiShare: most
+  source: "Creator's submission (issue #652)"
+  evidence: creator
+  notes: "I am one person making a fantasy RPG for phones, and Claude and AI art
+    tools help me with the code and the images. I decide how the game plays,
+    test every version and tune the waves. In this demo four heroes hold a wall
+    while you choose upgrades, build towers and fire specials: 20 waves, a boss
+    every 5, a dragon, then endless waves. It is a beta: anyone who sends bugs
+    or ideas gets a reward in the game at the worldwide launch. Discord:
+    https://discord.gg/vn8MVUqJEy"
+tech:
+  multiplayer: single
+genres:
+  - idle
+  - rpg
+  - tower-defense
+media:
+  cover: games/relic-survivors-eternal-siege/cover
+  screenshots:
+    - games/relic-survivors-eternal-siege/shot-1
+    - games/relic-survivors-eternal-siege/shot-2
+dates:
+  added: 2026-12-27
+  updated: 2026-12-27
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#652"
+  uploads:
+    ref: a33b409a2bd666d9
+    count: 1
