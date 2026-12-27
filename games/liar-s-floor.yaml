@@ -1,0 +1,44 @@
+slug: liar-s-floor
+title: Liar's Floor
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://liars-floor.apps.grok.bot/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-27
+creator:
+  name: Liar's Floor
+  handle: liar-s-floor
+made:
+  models: []
+  tools:
+    - cursor
+  aiShare: most
+  source: "Creator's submission (issue #656)"
+  evidence: creator
+  notes: Built with AI assistance (Grok Bot / Cursor + Three.js). Playable live
+    in-browser at https://liars-floor.apps.grok.bot/
+tech:
+  engine: threejs
+  multiplayer: online
+genres:
+  - strategy
+  - casual
+media:
+  cover: games/liar-s-floor/cover
+  screenshots:
+    - games/liar-s-floor/shot-1
+    - games/liar-s-floor/shot-2
+dates:
+  added: 2026-12-27
+  updated: 2026-12-27
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#656"
+  uploads:
+    ref: 049dd6d779cf4331
+    count: 1
