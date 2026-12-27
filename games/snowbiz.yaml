@@ -1,0 +1,47 @@
+slug: snowbiz
+title: Snowbiz
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://stuffthatslaps.com/games/snowbiz
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-27
+creator:
+  name: Knowmad / Stuff That Slaps
+  handle: stuffthatslaps
+  links:
+    - https://stuffthatslaps.itch.io
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: most
+  source: "Creator's submission (issue #646)"
+  evidence: creator
+  notes: "Built by Knowmad with AI coding tools (Claude Code): the art, sound and
+    music were made with AI. Design and tuning by hand. An idle tycoon game: tap
+    to shovel, hire crews and foremen, and grow a snow removal empire that earns
+    while you are away. Free, no ads, no account."
+tech:
+  multiplayer: single
+genres:
+  - simulation
+  - casual
+media:
+  cover: games/snowbiz/cover
+  screenshots:
+    - games/snowbiz/shot-1
+    - games/snowbiz/shot-2
+dates:
+  added: 2026-12-27
+  updated: 2026-12-27
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#646"
+  uploads:
+    ref: b01e91dbdc7d2736
+    count: 3
