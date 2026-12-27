@@ -1,0 +1,44 @@
+slug: still-stars-the-game
+title: "Still Stars: The Game"
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://play.playstillstars.com/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-27
+creator:
+  name: Still Stars
+  handle: still-stars
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: all
+  source: "Creator's submission (issue #648)"
+  evidence: creator
+  notes: "The code was written with Claude Code under human direction: the idea,
+    the world, the rules and the decisions come from a person who plays each
+    version and says what to change. The engine is three.js. Earth and Moon
+    images are from NASA. Weapon sounds are adapted from Red Eclipse (CC BY-SA
+    3.0)."
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - action
+  - adventure
+media:
+  cover: games/still-stars-the-game/cover
+  screenshots:
+    - games/still-stars-the-game/shot-1
+    - games/still-stars-the-game/shot-2
+dates:
+  added: 2026-12-27
+  updated: 2026-12-27
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#648"
