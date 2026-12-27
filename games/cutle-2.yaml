@@ -1,0 +1,47 @@
+slug: cutle-2
+title: Cutle 2
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://stuffthatslaps.com/games/cutle-2
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-27
+creator:
+  name: Knowmad / Stuff That Slaps
+  handle: stuffthatslaps
+  links:
+    - https://stuffthatslaps.itch.io
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: most
+  source: "Creator's submission (issue #644)"
+  evidence: creator
+  notes: "Built by Knowmad with AI coding tools (Claude Code): the art, sound and
+    music were made with AI. Design and tuning by hand. Cut a 3D object exactly
+    in half with one swipe; pieces are weighed by real volume. Daily Cut of the
+    Day plus Endless, Rush and Fair Share. Free, no ads, no account."
+tech:
+  multiplayer: single
+genres:
+  - puzzle
+  - casual
+media:
+  cover: games/cutle-2/cover
+  screenshots:
+    - games/cutle-2/shot-1
+    - games/cutle-2/shot-2
+dates:
+  added: 2026-12-27
+  updated: 2026-12-27
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#644"
+  uploads:
+    ref: f528581b893c2962
+    count: 3
