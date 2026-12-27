@@ -1,0 +1,49 @@
+slug: belfry-of-echoes
+title: Belfry of Echoes
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://nhalves.github.io/torre-dos-ecos/?lang=en
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-27
+repo: https://github.com/nhalves/torre-dos-ecos
+creator:
+  name: nhalves
+  handle: nhalves
+  links:
+    - https://github.com/nhalves
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: all
+  source: "Creator's submission (issue #650)"
+  evidence: creator
+  notes: "I bring the ideas, play every version and decide what stays. Claude
+    writes the code, the art scripts, the synthesized music and the texts. It is
+    an idle RPG: six heroes climb a tower and fight on their own, you tap on the
+    beat to hit harder, pick four of 24 cards per climb and ring the Great Bell
+    to start over stronger. No engine: React, TypeScript and the browser audio
+    API. Free, no ads, no sign-up, in English, Portuguese and Spanish."
+tech:
+  engine: react
+  multiplayer: single
+genres:
+  - idle
+  - rhythm
+  - rpg
+media:
+  cover: games/belfry-of-echoes/cover
+  screenshots:
+    - games/belfry-of-echoes/shot-1
+    - games/belfry-of-echoes/shot-2
+dates:
+  added: 2026-12-27
+  updated: 2026-12-27
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#650"
