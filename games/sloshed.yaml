@@ -1,0 +1,47 @@
+slug: sloshed
+title: Sloshed
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://stuffthatslaps.com/games/sloshed
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-27
+creator:
+  name: Knowmad / Stuff That Slaps
+  handle: stuffthatslaps
+  links:
+    - https://stuffthatslaps.itch.io
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #642)"
+  evidence: creator
+  notes: "Built by Knowmad with AI coding tools: the core loop, physics, modes and
+    UI were written with AI assistance, then tuned and playtested by hand. The
+    3D art, sound effects and music were made with AI."
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - arcade
+  - casual
+  - sports
+media:
+  cover: games/sloshed/cover
+  screenshots:
+    - games/sloshed/shot-1
+    - games/sloshed/shot-2
+dates:
+  added: 2026-12-27
+  updated: 2026-12-27
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#642"
+  uploads:
+    ref: e35bb37c5adb7cef
+    count: 3
