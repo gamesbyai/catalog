@@ -1,0 +1,36 @@
+slug: seoul-tray
+title: Seoul Tray
+tagline: Divide nine Korean dishes among three diners to match their bills exactly
+description: ""
+play:
+  url: "https://charim-menu.wanderinginn16.chatgpt.site/tray"
+  platforms: [browser, mobile]
+  controls:
+    - "Tap a guest and three dishes, then serve the tray"
+    - "1 to 9 select dishes, A/S/D change guests, R serves and Z undoes"
+creator:
+  name: Charim Menu Lab
+  handle: charim-menu-lab
+made:
+  models: []
+  providers: [openai]
+  tools: [codex]
+  aiShare: all
+  source: "Creator submission and in-game Game & privacy panel"
+  notes: >-
+    The project owner set the publishing goal. OpenAI Codex wrote the game, drew
+    the food and guests in code and drafted the text in four languages. A solver
+    checks that there is a single way to serve all three trays. The React page
+    loads a Preact play surface. The daily puzzle changes at midnight in Seoul.
+tech:
+  multiplayer: single
+genres: [puzzle, educational]
+media:
+  cover: games/seoul-tray/cover
+dates:
+  released: 2026-12-27
+  added: 2026-12-27
+  updated: 2026-12-27
+status: live
+provenance:
+  foundVia: pr
