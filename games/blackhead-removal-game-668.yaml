@@ -1,0 +1,42 @@
+slug: blackhead-removal-game-668
+title: Blackhead Removal Game
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://blackheadremovalgame.fun/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-28
+creator:
+  name: Alex Mercer
+  handle: alex-mercer
+made:
+  models: []
+  tools:
+    - cursor
+  aiShare: most
+  source: "Creator's submission (issue #668)"
+  evidence: creator
+  notes: Most of the gameplay code (scene setup, guest selection, squeeze and wipe
+    interactions) was generated with Cursor as an AI coding assistant, then
+    tuned and polished by hand for feel and mobile performance.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - simulation
+  - casual
+media:
+  cover: games/blackhead-removal-game/cover
+  screenshots:
+    - games/blackhead-removal-game/shot-1
+    - games/blackhead-removal-game/shot-2
+dates:
+  added: 2026-12-28
+  updated: 2026-12-28
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#668"
