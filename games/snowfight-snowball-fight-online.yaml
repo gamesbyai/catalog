@@ -1,0 +1,47 @@
+slug: snowfight-snowball-fight-online
+title: SnowFight (Snowball Fight Online)
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://snowfight.pandagames.io/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-28
+creator:
+  name: PandaGames
+  handle: pandagames2026
+  x: pandagames2026
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: most
+  source: "Creator's submission (issue #660)"
+  evidence: creator
+  notes: Built with Three.js and Claude Code. AI wrote most of the 3D scene,
+    multiplayer networking, map mechanics (avalanches, drawbridges, snow
+    cannons, penguins and a Yeti) and UI, while I directed the game design,
+    balance, maps and testing across desktop and mobile browsers. Six winter
+    maps, Red vs Blue or free-for-all, 12 unlockable heroes, instant play with
+    no download or sign-up.
+tech:
+  engine: threejs
+  multiplayer: online
+genres:
+  - action
+  - arcade
+  - io
+media:
+  cover: games/snowfight-snowball-fight-online/cover
+  screenshots:
+    - games/snowfight-snowball-fight-online/shot-1
+    - games/snowfight-snowball-fight-online/shot-2
+dates:
+  added: 2026-12-28
+  updated: 2026-12-28
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#660"
