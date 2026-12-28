@@ -1,0 +1,47 @@
+slug: spawn-hotel
+title: Spawn Hotel
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://www.spawn.co/@ultra17/spawn-hotel
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-28
+creator:
+  name: ULTRA17
+  handle: ultraclassics17
+  x: UltraClassics17
+made:
+  models: []
+  tools:
+    - spawn
+  aiShare: most
+  source: "Creator's submission (issue #670)"
+  evidence: creator
+  notes: "A cozy multiplayer hangout in a pixel-art hotel: chat, dance, play
+    arcade games, do quests and hotel jobs, and furnish your own room. Built in
+    Spawn, an AI-assisted game maker: I directed the design and tested it, and
+    AI wrote the code and helped make the graphics and text. The casino uses
+    play-money chips that can't be cashed out. No sign-up needed."
+tech:
+  multiplayer: online
+genres:
+  - simulation
+  - casual
+media:
+  cover: games/spawn-hotel/cover
+  screenshots:
+    - games/spawn-hotel/shot-1
+    - games/spawn-hotel/shot-2
+dates:
+  added: 2026-12-28
+  updated: 2026-12-28
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#670"
+  uploads:
+    ref: 4fd110366f97d909
+    count: 3
