@@ -1,0 +1,47 @@
+slug: i-see-you
+title: I See You
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://iseeyou.pandagames.io/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-28
+creator:
+  name: PandaGames
+  handle: pandagames2026
+  x: pandagames2026
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: most
+  source: "Creator's submission (issue #662)"
+  evidence: creator
+  notes: Built with Three.js and Claude Code. AI wrote most of the 3D horror
+    environments, lighting, multiplayer hide and seek loop, ghost AI and UI,
+    while I led the design, map layout, pacing and testing. Up to 10 players
+    hide across three maps (Baiyang Hospital, Ashgrove House, The Old
+    Schoolhouse), find fuses and escape before the ghost catches them and turns
+    them into hunters.
+tech:
+  engine: threejs
+  multiplayer: online
+genres:
+  - horror
+  - stealth
+  - survival
+media:
+  cover: games/i-see-you/cover
+  screenshots:
+    - games/i-see-you/shot-1
+    - games/i-see-you/shot-2
+dates:
+  added: 2026-12-28
+  updated: 2026-12-28
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#662"
