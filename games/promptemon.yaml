@@ -1,0 +1,40 @@
+slug: promptemon
+title: Promptemon
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://promptemon.ai/?utm_source=gamesbyai
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-28
+creator:
+  name: Jay & Maddy
+  handle: jay-maddy
+made:
+  models: []
+  tools:
+    - codex
+  aiShare: most
+  source: "Creator's submission (issue #672)"
+  evidence: creator
+  notes: "Built with OpenAI Codex over many rounds of playtesting and polish. It
+    is a satire of the AI industry: pick ChatGPT or Claude, choose a partner,
+    and battle across seven cities. No login. Suggested age 14+."
+tech:
+  multiplayer: single
+genres:
+  - adventure
+media:
+  cover: games/promptemon/cover
+  screenshots:
+    - games/promptemon/shot-1
+    - games/promptemon/shot-2
+dates:
+  added: 2026-12-28
+  updated: 2026-12-28
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#672"
