@@ -1,0 +1,50 @@
+slug: lemonade-tycoon
+title: Lemonade Tycoon
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://lemonadetycoon.pandagames.io/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-28
+creator:
+  name: PandaGames
+  handle: pandagames2026
+  x: pandagames2026
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: most
+  source: "Creator's submission (issue #664)"
+  evidence: creator
+  notes: Built with Three.js and Claude Code. AI wrote most of the 3D stand
+    visuals, recipe and pricing simulation, eight-district progression, manager
+    automation and global leaderboard, while I guided the gameplay balance,
+    progression and browser testing. Start with one park cart and grow into a
+    city-wide lemonade chain, playable free in any browser with no download or
+    sign-up.
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - simulation
+  - idle
+  - management
+media:
+  cover: games/lemonade-tycoon/cover
+  screenshots:
+    - games/lemonade-tycoon/shot-1
+    - games/lemonade-tycoon/shot-2
+dates:
+  added: 2026-12-28
+  updated: 2026-12-28
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#664"
+  uploads:
+    ref: aa341b042dc04753
+    count: 1
