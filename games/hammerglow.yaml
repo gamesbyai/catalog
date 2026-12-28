@@ -1,0 +1,50 @@
+slug: hammerglow
+title: Hammerglow
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://play-production-1230922a.up.railway.app/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-28
+creator:
+  name: Hammerglow
+  handle: hammerglowgame
+  links:
+    - https://hammerglowgame.itch.io
+made:
+  models: []
+  tools:
+    - cursor
+  aiShare: most
+  source: "Creator's submission (issue #666)"
+  evidence: creator
+  notes: >-
+    Hammerglow is a multiplayer 3D low-poly idle MMORPG in free early alpha.
+    Choose your own work, progress up to 12 hours offline, trade in a 100%
+    player-driven economy, and team up in parties of 1-4 in a shared 3D world.
+    Desktop browser.
+
+
+    AI tools helped with most of the code, art, 3D models, text and sound, with
+    human direction and review. Tools: Cursor and other AI coding agents, plus
+    AI image/3D/audio generation tools.
+tech:
+  multiplayer: online
+genres:
+  - idle
+  - rpg
+media:
+  cover: games/hammerglow/cover
+  screenshots:
+    - games/hammerglow/shot-1
+    - games/hammerglow/shot-2
+dates:
+  added: 2026-12-28
+  updated: 2026-12-28
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#666"
