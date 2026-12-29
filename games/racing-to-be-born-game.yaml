@@ -1,0 +1,41 @@
+slug: racing-to-be-born-game
+title: Racing to Be Born Game
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://racingtobeborngame.com/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-29
+creator:
+  name: Racing to Be Born Team
+  handle: racing-to-be-born-team
+made:
+  models: []
+  tools: []
+  aiShare: some
+  source: "Creator's submission (issue #678)"
+  evidence: creator
+  notes: Racing to Be Born Game is a free 3D browser arcade game where you steer
+    through a fast-paced obstacle course in a race to the egg. No downloads or
+    sign-up required — play instantly on desktop or mobile with smooth controls,
+    boosts, and replayable runs. Built as a vibe-coded, AI-assisted WebGL game.
+tech:
+  multiplayer: single
+genres:
+  - arcade
+  - racing
+media:
+  cover: games/racing-to-be-born-game/cover
+  screenshots:
+    - games/racing-to-be-born-game/shot-1
+    - games/racing-to-be-born-game/shot-2
+dates:
+  added: 2026-12-29
+  updated: 2026-12-29
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#678"
