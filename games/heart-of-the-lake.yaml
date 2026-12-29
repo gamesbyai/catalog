@@ -1,0 +1,51 @@
+slug: heart-of-the-lake
+title: Heart of the Lake
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://www.spawn.co/@ultra17/heart-of-the-lake
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-29
+creator:
+  name: ULTRA17
+  handle: ultraclassics17
+  x: UltraClassics17
+made:
+  models: []
+  tools:
+    - claude-code
+    - spawn
+  aiShare: most
+  source: "Creator's submission (issue #674)"
+  evidence: creator
+  notes: "AI wrote the code and made the pictures, characters, narrator and choir
+    with Spawn and Claude Code. I directed it, chose what stayed and tested it.
+    After a short film you explore: finish four tasks to open the moon gate,
+    then gather 24 lotus lanterns across two lakes, one of them shared with
+    other players. An unofficial fan recreation of the wedding in OpenAI's EIM-1
+    report, not made or approved by OpenAI. The guests' words and songs are the
+    agents' own, from that report, which states no reuse licence."
+tech:
+  engine: webgpu
+  multiplayer: online
+genres:
+  - adventure
+  - casual
+media:
+  cover: games/heart-of-the-lake/cover
+  screenshots:
+    - games/heart-of-the-lake/shot-1
+    - games/heart-of-the-lake/shot-2
+dates:
+  added: 2026-12-29
+  updated: 2026-12-29
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#674"
+  uploads:
+    ref: f08e373741759098
+    count: 3
