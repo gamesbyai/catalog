@@ -1,0 +1,48 @@
+slug: tabla-world
+title: Tabla World
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://tabla-world.pages.dev/en/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-29
+creator:
+  name: Aviel
+  handle: aviel
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: all
+  source: "Creator's submission (issue #686)"
+  evidence: creator
+  notes: "Claude Code (Anthropic) wrote the code. I set the direction: eight
+    classic games, one 3D table, free, no signup, in Hebrew, Arabic and English.
+    Claude built each rules engine, the CPU opponents, the online rooms and the
+    3D table (CSS 3D, no game engine). My part was the design, the rules checks,
+    and playing every game on desktop and phone and sending back what broke.
+    Server side is a Cloudflare Worker, hosting on Cloudflare Pages."
+tech:
+  multiplayer: single
+genres:
+  - strategy
+  - board
+  - party
+media:
+  cover: games/tabla-world/cover
+  screenshots:
+    - games/tabla-world/shot-1
+    - games/tabla-world/shot-2
+dates:
+  added: 2026-12-29
+  updated: 2026-12-29
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#686"
+  uploads:
+    ref: 5feaa07ddb43ff3e
+    count: 1
