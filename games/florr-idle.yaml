@@ -1,0 +1,44 @@
+slug: florr-idle
+title: Florr Idle
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://idle.6hx9.com/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-29
+creator:
+  name: florr_idle_dev
+  handle: florr-idle-dev
+made:
+  models: []
+  tools:
+    - chatgpt
+  aiShare: all
+  source: "Creator's submission (issue #676)"
+  evidence: creator
+  notes: "Disclosure: I am the developer (florr_idle_dev). Florr Idle is a free,
+    unofficial fan-made idle/incremental browser game, not affiliated with
+    florr.io. All of the code was written with AI (ChatGPT and Gemini); I
+    directed design, testing and deployment. Grow a flower, battle garden mobs,
+    collect petals, progress while idle, and join online squads/world bosses. A
+    free account registration is required to play. Community Discord:
+    https://discord.gg/2SpbDE9U3"
+tech:
+  multiplayer: online
+genres:
+  - idle
+media:
+  cover: games/florr-idle/cover
+  screenshots:
+    - games/florr-idle/shot-1
+    - games/florr-idle/shot-2
+dates:
+  added: 2026-12-29
+  updated: 2026-12-29
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#676"
