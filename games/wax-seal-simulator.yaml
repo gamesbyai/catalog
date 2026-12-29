@@ -1,0 +1,46 @@
+slug: wax-seal-simulator
+title: Wax Seal Simulator
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://whohadthekey.pages.dev/seal?s=news
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-29
+creator:
+  name: Tenkeep
+  handle: whohadthekey
+  links:
+    - https://whohadthekey.itch.io
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: all
+  source: "Creator's submission (issue #680)"
+  evidence: creator
+  notes: Claude Code wrote the game. The wax is drawn live on a canvas from a
+    height map, so bubbles, cracks and crooked stamps come from the player's own
+    timing. People on our side set the direction and approved the release.
+    Tenkeep is a partner of DeNet, a storage service, and earns a commission on
+    DeNet purchases; the game page carries information about DeNet storage.
+tech:
+  engine: canvas
+  multiplayer: single
+genres:
+  - simulation
+  - casual
+media:
+  cover: games/wax-seal-simulator/cover
+  screenshots:
+    - games/wax-seal-simulator/shot-1
+    - games/wax-seal-simulator/shot-2
+dates:
+  added: 2026-12-29
+  updated: 2026-12-29
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#680"
