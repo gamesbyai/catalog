@@ -1,0 +1,51 @@
+slug: undertow-io
+title: Undertow.io
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://undertowio.com/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-29
+creator:
+  name: Undertow.io
+  handle: undertowio-com
+  links:
+    - https://tiktok.com/@undertowio.com
+made:
+  models:
+    - claude-opus-5-5
+  tools:
+    - claude-code
+  aiShare: all
+  source: "Creator's submission (issue #688)"
+  evidence: creator
+  notes: "I chose the direction, played every version and said what felt wrong:
+    the whirlpool's pull, phone steering, balance and how ships level up. Claude
+    Code wrote the code in small steps: the rules, the server, the 3D graphics
+    with three.js, and the music and sounds. Ships were balanced with thousands
+    of matches between bots."
+tech:
+  engine: threejs
+  multiplayer: online
+genres:
+  - action
+  - shooter
+  - io
+media:
+  cover: games/undertow-io/cover
+  screenshots:
+    - games/undertow-io/shot-1
+    - games/undertow-io/shot-2
+dates:
+  added: 2026-12-29
+  updated: 2026-12-29
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#688"
+  uploads:
+    ref: 1d56125991e9dbfc
+    count: 1
