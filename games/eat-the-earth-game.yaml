@@ -1,0 +1,47 @@
+slug: eat-the-earth-game
+title: Eat the Earth Game
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://eattheearthgame.net/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-29
+creator:
+  name: eattheearthgame
+  handle: eattheearthgame
+made:
+  models: []
+  tools:
+    - cursor
+  aiShare: most
+  source: "Creator's submission (issue #684)"
+  evidence: creator
+  notes: This is a vibe-coded browser game built with AI assistance using Cursor
+    for code and art. Eat the Earth Game is a free 3D first-person cake-eating
+    browser game playable instantly on desktop and mobile with no download.
+    Start by scooping cake out of a red car, unlock bigger utensils and flavors,
+    eat entire neighborhoods and oceans, and devour the whole planet (plus a
+    bonus Solar System dessert stage).
+tech:
+  multiplayer: single
+genres:
+  - arcade
+  - casual
+media:
+  cover: games/eat-the-earth-game/cover
+  screenshots:
+    - games/eat-the-earth-game/shot-1
+    - games/eat-the-earth-game/shot-2
+dates:
+  added: 2026-12-29
+  updated: 2026-12-29
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#684"
+  uploads:
+    ref: 82d7cc4aa23eeb00
+    count: 2
