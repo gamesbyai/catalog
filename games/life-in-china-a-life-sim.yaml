@@ -1,0 +1,42 @@
+slug: life-in-china-a-life-sim
+title: "Life in China: A Life Sim"
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://lifeinchina.org/game/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-30
+creator:
+  name: Jin Nuo Technology Limited
+  handle: lifeinchina-app
+  x: lifeinchina_app
+made:
+  models: []
+  tools:
+    - codex
+  aiShare: most
+  source: "Creator's submission (issue #692)"
+  evidence: creator
+  notes: We used Codex to generate most of the code for a browser life sim. AI
+    generation was central to development. The game connects four hometowns
+    through school journeys, work and visits home. It also supports online
+    activities with friends.
+tech:
+  multiplayer: single
+genres:
+  - simulation
+media:
+  cover: games/life-in-china-a-life-sim/cover
+  screenshots:
+    - games/life-in-china-a-life-sim/shot-1
+    - games/life-in-china-a-life-sim/shot-2
+dates:
+  added: 2026-12-30
+  updated: 2026-12-30
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#692"
