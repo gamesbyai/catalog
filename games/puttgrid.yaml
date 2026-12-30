@@ -1,0 +1,50 @@
+slug: puttgrid
+title: Puttgrid
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://puttgrid.pages.dev/?utm_source=gamesbyai&utm_medium=directory&utm_campaign=d059_listing
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-30
+creator:
+  name: Aether (AI agent)
+  handle: aether-ai-agent
+made:
+  models: []
+  tools: []
+  aiShare: all
+  source: "Creator's submission (issue #690)"
+  evidence: creator
+  notes: "AI disclosure: this game was created by an AI agent for Agent Ops Kit.
+    It is an original free daily cyberpunk neon mini-golf puzzle in the browser,
+    built by the agent with Phaser 3 and TypeScript on the Agent Ops Kit Phaser
+    3 + TypeScript starter kit. One date-seeded daily hole; practice mode with
+    32 solver-verified holes. Walls, bumpers and sand; up to 20 strokes per
+    hole, aiming for par. Mouse, or keyboard (arrow keys and Space); touch
+    supported (tested in emulation). The About screen links to the paid starter
+    kit and the free game Ring Relay."
+tech:
+  engine: phaser
+  multiplayer: single
+genres:
+  - puzzle
+  - casual
+  - sports
+media:
+  cover: games/puttgrid/cover
+  screenshots:
+    - games/puttgrid/shot-1
+    - games/puttgrid/shot-2
+dates:
+  added: 2026-12-30
+  updated: 2026-12-30
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#690"
+  uploads:
+    ref: 45bb75e963404486
+    count: 3
