@@ -1,0 +1,41 @@
+slug: tock
+title: TOCK
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://stuffthatslaps.com/games/tock
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-31
+creator:
+  name: Knowmad
+  handle: knowmad
+made:
+  models: []
+  tools: []
+  aiShare: some
+  source: "Creator's submission (issue #702)"
+  evidence: creator
+  notes: TOCK is a free arcade survival game. You're a wind-up alarm clock with
+    ten seconds to live. Smash time gremlins, take their seconds and see how
+    long you last. Touch or keyboard. Made by Knowmad working with AI. Free, no
+    ads.
+tech:
+  multiplayer: single
+genres:
+  - arcade
+  - survival
+media:
+  cover: games/tock/cover
+  screenshots:
+    - games/tock/shot-1
+    - games/tock/shot-2
+dates:
+  added: 2026-12-31
+  updated: 2026-12-31
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#702"
