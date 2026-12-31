@@ -1,0 +1,48 @@
+slug: real-estate-addicted
+title: Real Estate Addicted
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://realestateaddicted.com/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-31
+creator:
+  name: Real Estate Addicted
+  handle: real-estate-addicted
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #700)"
+  evidence: creator
+  notes: "Free browser-based realistic US real estate investing simulation across
+    all 50 states + 100 iconic US Trophy Properties. Start with $40,000,
+    negotiate offers, use 20% down loans, screen tenants, manage BRRRR rehabs,
+    and collect rent with true 1-of-1 property ownership. Built with AI-assisted
+    development & graphics. The current branding uses AI-assisted Concept A art:
+    a colorful cartoon cityscape with a smiling investor holding a golden key
+    and a SOLD sign."
+tech:
+  multiplayer: single
+genres:
+  - simulation
+  - strategy
+  - management
+media:
+  cover: games/real-estate-addicted/cover
+  screenshots:
+    - games/real-estate-addicted/shot-1
+    - games/real-estate-addicted/shot-2
+dates:
+  added: 2026-12-31
+  updated: 2026-12-31
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#700"
+  uploads:
+    ref: e11960e87b0ba6c9
+    count: 2
