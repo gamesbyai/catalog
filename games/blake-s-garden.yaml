@@ -1,0 +1,46 @@
+slug: blake-s-garden
+title: Blake's Garden
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://portfolio.frisun.studio/blakes-garden/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2026-12-31
+creator:
+  name: Fabio Frisone, Frisun
+  handle: fabio-frisone-frisun
+made:
+  models: []
+  tools:
+    - claude-ai
+  aiShare: most
+  source: "Creator's submission (issue #694)"
+  evidence: creator
+  notes: You are the poet William Blake in 1800. One key turns the world into an
+    ink drawing. Follow a lark, find the spot where the cottage matches the
+    picture Blake really drew, then ink and print the page. A demo of about 5
+    minutes with a beginning and an end, on computer and phone. Claude wrote the
+    code (Three.js) and built the 3D (Blender) and the music. I had the idea,
+    directed it and checked the history. The drawing is Blake's own, from the
+    Library of Congress. The Play the game button is on the page.
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - puzzle
+  - adventure
+media:
+  cover: games/blake-s-garden/cover
+  screenshots:
+    - games/blake-s-garden/shot-1
+    - games/blake-s-garden/shot-2
+dates:
+  added: 2026-12-31
+  updated: 2026-12-31
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#694"
