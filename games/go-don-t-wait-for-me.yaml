@@ -1,0 +1,50 @@
+slug: go-don-t-wait-for-me
+title: Go! Don’t Wait for Me
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://go.nappingrakko.com/en?p=gamesbyai
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2027-01-01
+creator:
+  name: Napping Rakko
+  handle: nappingrakko
+  links:
+    - https://nappingrakko.itch.io
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: all
+  source: "Creator's submission (issue #716)"
+  evidence: creator
+  notes: I designed the gameplay and mechanics myself and used AI tools to build
+    the game. Claude Code wrote the code and built the desert in Three.js.
+    ElevenLabs made both voices, the raptor cries and most of the other sound
+    effects. The pictures in the opening film were generated with Muse. The
+    raptor started from a free CC0 model by Grab3D, which was made with AI help,
+    and Claude reworked it and animated it for the game.
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - action
+  - survival
+media:
+  cover: games/go-don-t-wait-for-me/cover
+  screenshots:
+    - games/go-don-t-wait-for-me/shot-1
+    - games/go-don-t-wait-for-me/shot-2
+dates:
+  added: 2027-01-01
+  updated: 2027-01-01
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#716"
+  uploads:
+    ref: e05e1c4c21988653
+    count: 3
