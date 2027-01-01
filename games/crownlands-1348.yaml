@@ -1,0 +1,39 @@
+slug: crownlands-1348
+title: Crownlands 1348
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://playcrownlands.com/play/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2027-01-01
+creator:
+  name: Ricardo / Crownlands
+  handle: ricardo-crownlands
+made:
+  models: []
+  tools: []
+  aiShare: all
+  source: "Creator's submission (issue #721)"
+  evidence: creator
+  notes: "Crownlands 1348 was built 100% with AI, including code, art, audio, and
+    writing. It is a free browser strategy game: start with one castle, scout,
+    march, and fight on arrival in a shared Moravia world."
+tech:
+  multiplayer: online
+genres:
+  - strategy
+media:
+  cover: games/crownlands-1348/cover
+  screenshots:
+    - games/crownlands-1348/shot-1
+    - games/crownlands-1348/shot-2
+dates:
+  added: 2027-01-01
+  updated: 2027-01-01
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#721"
