@@ -1,0 +1,51 @@
+slug: stop-don-t-come-closer
+title: Stop! Don’t Come Closer
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://stop.nappingrakko.com/en?p=gamesbyai
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2027-01-01
+creator:
+  name: Napping Rakko
+  handle: nappingrakko
+  links:
+    - https://nappingrakko.itch.io
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: all
+  source: "Creator's submission (issue #715)"
+  evidence: creator
+  notes: I designed the gameplay and mechanics myself and used AI tools to build
+    the game. Claude Code wrote the code in Three.js, plus the server for online
+    rounds. The people, the trees and the raptor are 3D models made in code, and
+    so are most of the sound effects. The night insects and the rifle being
+    loaded were generated with ElevenLabs. I played each version and told Claude
+    what to change.
+tech:
+  engine: threejs
+  multiplayer: online
+genres:
+  - shooter
+  - stealth
+  - survival
+media:
+  cover: games/stop-don-t-come-closer/cover
+  screenshots:
+    - games/stop-don-t-come-closer/shot-1
+    - games/stop-don-t-come-closer/shot-2
+dates:
+  added: 2027-01-01
+  updated: 2027-01-01
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#715"
+  uploads:
+    ref: e065c6227763ca5b
+    count: 3
