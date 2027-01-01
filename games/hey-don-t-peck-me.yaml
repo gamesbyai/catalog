@@ -1,0 +1,52 @@
+slug: hey-don-t-peck-me
+title: Hey! Don’t Peck Me
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://peck.nappingrakko.com/en?p=gamesbyai
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2027-01-01
+creator:
+  name: Napping Rakko
+  handle: nappingrakko
+  links:
+    - https://nappingrakko.itch.io
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: all
+  source: "Creator's submission (issue #710)"
+  evidence: creator
+  notes: I designed the gameplay and mechanics myself and used AI tools to build
+    the game. Claude Code wrote the game in Three.js, plus the server for online
+    races. The gliders, the pterosaurs and the canyon are 3D models made in
+    code, and so are the sound effects. The music came from Google Lyria. I
+    played each version and told Claude what to change. For example, I asked for
+    the glider to pull harder to one side when that wing has more holes, and for
+    the camera to stay level in turns because tilting made me dizzy.
+tech:
+  engine: threejs
+  multiplayer: online
+genres:
+  - action
+  - party
+  - racing
+media:
+  cover: games/hey-don-t-peck-me/cover
+  screenshots:
+    - games/hey-don-t-peck-me/shot-1
+    - games/hey-don-t-peck-me/shot-2
+dates:
+  added: 2027-01-01
+  updated: 2027-01-01
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#710"
+  uploads:
+    ref: 186126ede55fe568
+    count: 3
