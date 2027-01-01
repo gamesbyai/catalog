@@ -1,0 +1,49 @@
+slug: recrown
+title: Recrown
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://recrown.io/?from=gamesbyai
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2027-01-01
+creator:
+  name: nerlfield
+  handle: nerlfield
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: all
+  source: "Creator's submission (issue #706)"
+  evidence: creator
+  notes: Claude Code wrote the code, the bots, the tests and the texts, and draws
+    everything as WebGL without an engine or an image generator. I played and
+    sent it back. The first version was repetitive with too little strategy, so
+    it was rebuilt after a day. Beaten kings kept coming back in the middle of
+    my land, so now a king without towns and people is out. Bots attacked me and
+    I could not tell why, so now they say it. Sounds and music are CC0
+    recordings by Kenney and RandomMind.
+tech:
+  engine: webgl
+  multiplayer: online
+genres:
+  - strategy
+  - io
+media:
+  cover: games/recrown/cover
+  screenshots:
+    - games/recrown/shot-1
+    - games/recrown/shot-2
+dates:
+  added: 2027-01-01
+  updated: 2027-01-01
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#706"
+  uploads:
+    ref: 7df2051df75b8e89
+    count: 3
