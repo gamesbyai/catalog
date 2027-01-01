@@ -1,0 +1,41 @@
+slug: track-attack
+title: TRACK ATTACK
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://stuffthatslaps.com/games/track-attack
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2027-01-01
+creator:
+  name: Knowmad
+  handle: knowmad
+made:
+  models: []
+  tools: []
+  aiShare: some
+  source: "Creator's submission (issue #719)"
+  evidence: creator
+  notes: Free, no ads, no account. Made by Knowmad working with AI. Run the 100
+    meters as a cheetah, a bull, a monkey, a Roomba or a beaver. Tap the rhythm,
+    throw a banana and break ten seconds. Free, no download.
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - arcade
+  - racing
+media:
+  cover: games/track-attack/cover
+  screenshots:
+    - games/track-attack/shot-1
+    - games/track-attack/shot-2
+dates:
+  added: 2027-01-01
+  updated: 2027-01-01
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#719"
