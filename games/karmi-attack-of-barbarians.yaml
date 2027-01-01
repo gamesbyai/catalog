@@ -1,0 +1,45 @@
+slug: karmi-attack-of-barbarians
+title: "Karmi: Attack Of Barbarians"
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://eccbaby-ux.github.io/karmi/en/?src=ai-gamesbyai-en
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2027-01-01
+creator:
+  name: Karmi Game
+  handle: karmi-game
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: all
+  source: "Creator's submission (issue #723)"
+  evidence: creator
+  notes: Karmi is made by an independent developer in Unity, with Claude Code for
+    the programming. The key art was made with an AI image generator and the
+    music with an AI music tool. The screenshots and the gameplay in the trailer
+    are real.
+tech:
+  engine: unity
+  multiplayer: online
+genres:
+  - strategy
+media:
+  cover: games/karmi-attack-of-barbarians/cover
+  screenshots:
+    - games/karmi-attack-of-barbarians/shot-1
+    - games/karmi-attack-of-barbarians/shot-2
+dates:
+  added: 2027-01-01
+  updated: 2027-01-01
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#723"
+  uploads:
+    ref: 6cec70b0507b18c9
+    count: 3
