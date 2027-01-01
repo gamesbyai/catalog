@@ -1,0 +1,39 @@
+slug: leo-racing
+title: Leo Racing
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://arcadeleo.com/game/leo-racing
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2027-01-01
+creator:
+  name: Martin Buckley
+  handle: martin-buckley
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: all
+  source: "Creator's submission (issue #725)"
+  evidence: creator
+  notes: Built with Claude Code and Three.js. AI wrote all of the code.
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - arcade
+media:
+  cover: games/leo-racing/cover
+  screenshots:
+    - games/leo-racing/shot-1
+    - games/leo-racing/shot-2
+dates:
+  added: 2027-01-01
+  updated: 2027-01-01
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#725"
