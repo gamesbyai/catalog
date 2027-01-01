@@ -1,0 +1,51 @@
+slug: furry-pancake
+title: Furry Pancake
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://squish.nappingrakko.com/en?p=gamesbyai
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2027-01-01
+creator:
+  name: Napping Rakko
+  handle: nappingrakko
+  links:
+    - https://nappingrakko.itch.io
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: all
+  source: "Creator's submission (issue #711)"
+  evidence: creator
+  notes: I designed the gameplay and mechanics myself and used AI tools to build
+    the game. Claude Code wrote the game in Three.js. The 25 animals are
+    modelled in code, fur included. The sounds and the piano music came from
+    ElevenLabs. I played each version and told Claude what to change. For
+    example, the birds’ feathers came out too big twice, so I kept asking until
+    they were fine enough. I also asked for the animal to look back at you when
+    you stop rubbing.
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - simulation
+  - casual
+media:
+  cover: games/furry-pancake/cover
+  screenshots:
+    - games/furry-pancake/shot-1
+    - games/furry-pancake/shot-2
+dates:
+  added: 2027-01-01
+  updated: 2027-01-01
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#711"
+  uploads:
+    ref: 0bcb553ba3d6da93
+    count: 3
