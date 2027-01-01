@@ -1,0 +1,51 @@
+slug: shh-don-t-paddle
+title: Shh! Don’t Paddle
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://paddle.nappingrakko.com/en?p=gamesbyai
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2027-01-01
+creator:
+  name: Napping Rakko
+  handle: nappingrakko
+  links:
+    - https://nappingrakko.itch.io
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: all
+  source: "Creator's submission (issue #708)"
+  evidence: creator
+  notes: I designed the gameplay and mechanics myself and used AI tools to build
+    the game. Claude Code wrote the game in Three.js, plus the server for online
+    races. The canoes, the paddlers and the mosasaur are 3D models made in code,
+    and so are the sound effects. The music came from Google Lyria. I played
+    each version and told Claude what to change. For example, I asked for eight
+    different hairstyles, and for faces that get angry when you bump into them.
+tech:
+  engine: threejs
+  multiplayer: online
+genres:
+  - party
+  - racing
+  - stealth
+media:
+  cover: games/shh-don-t-paddle/cover
+  screenshots:
+    - games/shh-don-t-paddle/shot-1
+    - games/shh-don-t-paddle/shot-2
+dates:
+  added: 2027-01-01
+  updated: 2027-01-01
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#708"
+  uploads:
+    ref: 9d97797377aa7ead
+    count: 3
