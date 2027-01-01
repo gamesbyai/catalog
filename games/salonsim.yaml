@@ -1,0 +1,42 @@
+slug: salonsim
+title: SalonSim
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://salonsim.com/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2027-01-01
+creator:
+  name: SalonSim
+  handle: salonsim
+made:
+  models: []
+  tools: []
+  aiShare: most
+  source: "Creator's submission (issue #704)"
+  evidence: creator
+  notes: Built SalonSim as a free 3D eyebrow salon simulator browser game using
+    WebGL/Three.js and AI-assisted coding for rapid prototyping of the 8 styling
+    tools (trimming, plucking, tinting, brushing, and scoring), then hand-tuned
+    the 3D mesh interactions, tool feel, and challenge grading so it runs
+    smoothly in desktop and mobile browsers with no download or signup.
+tech:
+  multiplayer: single
+genres:
+  - simulation
+  - casual
+media:
+  cover: games/salonsim/cover
+  screenshots:
+    - games/salonsim/shot-1
+    - games/salonsim/shot-2
+dates:
+  added: 2027-01-01
+  updated: 2027-01-01
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#704"
