@@ -1,0 +1,53 @@
+slug: sorry-about-your-roof
+title: Sorry About Your Roof
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://sunnybyte.itch.io/sorry-about-your-roof
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2027-01-02
+creator:
+  name: Sunnybyte Game Studio
+  handle: sunnybytegames
+  x: SunnyByteGames
+made:
+  models: []
+  tools:
+    - claude-code
+    - chatgpt
+  aiShare: all
+  source: "Creator's submission (issue #736)"
+  evidence: creator
+  notes: "Claude wrote the code, the texts and the sounds and arranged the music,
+    which is played with the Fluid R3 recordings by Frank Wen. ChatGPT drew the
+    logo, the icons and the neighbours. We decided how the game should look and
+    feel, played it and sent things back until they were right. Every building
+    is made of small blocks and is checked for support, so a house without a
+    ground floor comes down. Reach the damage target before the police arrive,
+    or play freely. Two towns are free in the browser, the full version is a
+    paid download. Bright flashes: Settings has a Soft option."
+tech:
+  engine: threejs
+  multiplayer: single
+genres:
+  - simulation
+  - arcade
+  - sandbox
+media:
+  cover: games/sorry-about-your-roof/cover
+  screenshots:
+    - games/sorry-about-your-roof/shot-1
+    - games/sorry-about-your-roof/shot-2
+dates:
+  added: 2027-01-02
+  updated: 2027-01-02
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#736"
+  uploads:
+    ref: cb50c10d5c75595b
+    count: 3
