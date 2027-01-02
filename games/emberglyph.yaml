@@ -1,0 +1,47 @@
+slug: emberglyph
+title: Emberglyph
+tagline: Submitted by its creator; the description is added during review.
+description: ""
+play:
+  url: https://verdantarcade.com/play/emberglyph/
+  platforms:
+    - browser
+  embedPermission:
+    by: submission
+    date: 2027-01-02
+creator:
+  name: Verdant Arcade
+  handle: verdant-arcade
+made:
+  models: []
+  tools:
+    - claude-code
+  aiShare: most
+  source: "Creator's submission (issue #734)"
+  evidence: creator
+  notes: Made with a lot of help from AI. Claude wrote most of the code, in plain
+    JavaScript. Emberglyph is a free online RPG where everyone shares one world
+    drawn entirely from text. Explore, fight, fish, race horses and join in on
+    bosses, or play the story on your own. It runs in the browser on phone and
+    computer, with no download or account.
+tech:
+  multiplayer: online
+genres:
+  - adventure
+  - open-world
+  - rpg
+media:
+  cover: games/emberglyph/cover
+  screenshots:
+    - games/emberglyph/shot-1
+    - games/emberglyph/shot-2
+dates:
+  added: 2027-01-02
+  updated: 2027-01-02
+status: live
+provenance:
+  foundVia: form
+  submittedBy: "#734"
+  uploads:
+    ref: 5a351a6488beab5f
+    count: 1
